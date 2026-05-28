@@ -16,5 +16,9 @@ repository's.
 - `classify_registry.py` — one-off pass that added `policy_type` and
   `policy_short_label` to each fact-check JSON.
 
-The verified end product of this chain is the set of JSONs in `../fact_checks/`,
-which `build_table.py` consumes deterministically.
+The verified end product of this chain is the set of JSONs in `../fact_checks/`.
+From those, `../build_table.py` deterministically emits the flat
+machine-readable registry `../output/registry.csv` (plus the LaTeX tables). The
+flat `temporary_cuts.csv` that `merge_factchecks.py` writes into the paper
+repo's data tree is *not* a deliverable here and has been superseded by
+`../output/registry.csv`.
