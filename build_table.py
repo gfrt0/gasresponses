@@ -288,8 +288,8 @@ def render_summary_table() -> str:
         r"Combinations join with \texttt{+} (e.g.\ \texttt{E+V} = excise and VAT cuts). "
         r"At-pump magnitudes are absolute VAT-inclusive c/L changes (cuts and hikes both shown as positive). "
         r"Magnitudes are shown as \texttt{petrol\,/\,diesel}; \texttt{---} marks an unaffected or unquantified fuel. "
-        r"Per-cell legal references, dates, and policy mechanisms are available in the replication archive "
-        r"(\texttt{data/derived/fact\_checks/*.json}). "
+        r"Per-cell legal references, dates, and policy mechanisms are available in the companion data repository "
+        r"\textit{gasresponses} (\url{https://github.com/gfrt0/gasresponses}). "
         r"\textit{Source}: author elaboration on national legal gazettes and ministry communications.}"
     )
     lines.append(r"\end{table}")
