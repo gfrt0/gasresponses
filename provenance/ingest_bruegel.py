@@ -2,10 +2,10 @@
 prices' xlsx (Sgaravatti, Tagliapietra, Zachmann; latest 31 July 2023) and
 extract fuel-tax measures relevant for donor-pool screening.
 
-We only care about measures that depress retail petrol or diesel prices in
-the EU member-state donor pool used in our DiD. Excluded: heating-oil-only
-cuts, LPG-only cuts, fuel-allowance social transfers (don't affect retail
-prices), agricultural diesel rebates (don't affect general retail).
+We only care about measures that depress retail petrol or diesel prices across
+the EU member-state donor pool. Excluded: heating-oil-only cuts, LPG-only cuts,
+fuel-allowance social transfers (don't affect retail prices), agricultural
+diesel rebates (don't affect general retail).
 """
 
 from __future__ import annotations

@@ -13,7 +13,7 @@ Controlled vocabulary for policy_type (combinations joined with "+"):
 policy_short_label is a 1-line human-readable nickname for the measure
 (intended for map tooltips), or "None" / "Donor-clean" where no measure.
 
-Run:  python scripts/classify_registry.py
+Run:  python provenance/classify_registry.py
 """
 
 from __future__ import annotations
