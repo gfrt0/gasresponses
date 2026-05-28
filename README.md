@@ -118,9 +118,6 @@ If you use this registry, please cite it:
   title        = {{gasresponses}: A Cross-Country Registry of European
                   Fuel-Price Policy Responses (2022 and 2026 Episodes)},
   year         = {2026},
-  doi          = {10.5281/zenodo.20428415},
-  howpublished = {\url{https://doi.org/10.5281/zenodo.20428415}},
-  note         = {Author elaboration on national legal gazettes and ministry
-                  communications}
+  doi          = {10.5281/zenodo.20428415}
 }
 ```
