@@ -23,6 +23,14 @@ Each episode is anchored on the Italian excise-cut date and observed over a
 A country's measure enters the registry for an episode if it overlaps that
 window. Coverage is EU-27 + UK (28 entities).
 
+## Machine-readable registry (`temporary_cuts.csv`)
+
+`temporary_cuts.csv` is the flat, machine-readable cross-country cuts registry
+(Bruegel/ThinkEuropa parsed measures with the fact-check overlay merged in). It
+is what downstream donor-screening code consumes to decide which countries are
+"clean" donors for a given event window. Downstream replication code should
+fetch it from here rather than vendoring a copy.
+
 ## Reproduce the table
 
 The table is built deterministically from the curated per-country fact-check
