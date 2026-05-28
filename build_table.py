@@ -1,11 +1,10 @@
-"""Build the cross-country fuel-policy registry table from the curated
-fact-check JSONs in ./fact_checks/.
+"""Build the cross-country fuel-policy registry from the curated fact-check
+JSONs in ./fact_checks/.
 
 Outputs (into ./output/):
-  - app_registry_summary.tex  : the compact summary table used in the paper
-                                (Forte, "Welfare Effects of the 2026 Italian
-                                Fuel-Excise Cut"). Byte-identical to the table
-                                the paper inputs.
+  - registry.csv              : flat, machine-readable registry, one row per
+                                country-episode.
+  - app_registry_summary.tex  : compact LaTeX summary table.
   - app_registry_2022.tex,
     app_registry_2026.tex     : per-episode landscape longtables.
 And updates README.md in place: the markdown registry table is written between
@@ -17,6 +16,7 @@ Stdlib only. Run:
 
 from __future__ import annotations
 
+import csv
 import json
 import re
 from pathlib import Path
@@ -347,6 +347,71 @@ def render_summary_markdown() -> str:
     return "\n".join(out) + note + "\n"
 
 
+# --------------------------------------------------------------- machine-readable CSV
+
+_CSV_COLUMNS = [
+    "country",
+    "episode",
+    "policy_type",
+    "policy_label",
+    "fuel_scope",
+    "in_force_or_announced",
+    "start_date",
+    "end_date",
+    "magnitude_eur_per_l",
+    "magnitude_eur_per_l_petrol",
+    "magnitude_eur_per_l_diesel",
+    "affects_general_retail",
+    "confidence",
+    "primary_source_url",
+    "secondary_source_url",
+]
+
+
+def _norm_bool(v) -> bool:
+    if isinstance(v, bool):
+        return v
+    if isinstance(v, str):
+        return v.strip().lower() in {"yes", "y", "true", "1"}
+    return False
+
+
+def _csv_row(d: dict) -> dict:
+    def _val(key: str):
+        v = d.get(key)
+        return "" if v is None else v
+
+    return {
+        "country": _val("country"),
+        "episode": _val("episode"),
+        "policy_type": d.get("policy_type", "N"),
+        "policy_label": _val("policy_short_label"),
+        "fuel_scope": _val("fuel_scope"),
+        "in_force_or_announced": _val("in_force_or_announced"),
+        "start_date": _val("verified_start_date"),
+        "end_date": _val("verified_end_date"),
+        "magnitude_eur_per_l": _val("verified_magnitude_eur_per_l"),
+        "magnitude_eur_per_l_petrol": _val("verified_magnitude_eur_per_l_petrol"),
+        "magnitude_eur_per_l_diesel": _val("verified_magnitude_eur_per_l_diesel"),
+        "affects_general_retail": _norm_bool(d.get("affects_general_retail")),
+        "confidence": _val("confidence"),
+        "primary_source_url": _val("primary_source_url"),
+        "secondary_source_url": _val("secondary_source_url"),
+    }
+
+
+def write_registry_csv() -> None:
+    rows = [_csv_row(json.loads(f.read_text(encoding="utf-8")))
+            for f in sorted(FACT_CHECKS.glob("*.json"))]
+    rows.sort(key=lambda r: (r["country"], r["episode"]))
+    out_path = OUT / "registry.csv"
+    with out_path.open("w", encoding="utf-8", newline="") as fh:
+        writer = csv.DictWriter(fh, fieldnames=_CSV_COLUMNS)
+        writer.writeheader()
+        writer.writerows(rows)
+    print(f"Wrote {out_path}")
+
+
 def _update_readme_table() -> None:
     if not README.exists():
         return
@@ -360,6 +425,7 @@ def _update_readme_table() -> None:
 
 def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
+    write_registry_csv()
     out_summary = OUT / "app_registry_summary.tex"
     out_summary.write_text(render_summary_table(), encoding="utf-8")
     print(f"Wrote {out_summary}")

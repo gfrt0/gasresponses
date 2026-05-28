@@ -24,13 +24,14 @@ Each episode is anchored on the Italian excise-cut date and observed over a
 A country's measure enters the registry for an episode if it overlaps that
 window. Coverage is EU-27 + UK (28 entities).
 
-## Machine-readable registry (`temporary_cuts.csv`)
+## Machine-readable registry (`output/registry.csv`)
 
-`temporary_cuts.csv` is the flat, machine-readable cross-country cuts registry
-(Bruegel/ThinkEuropa parsed measures with the fact-check overlay merged in). It
-is what downstream donor-screening code consumes to decide which countries are
-"clean" donors for a given event window. Downstream replication code should
-fetch it from here rather than vendoring a copy.
+`output/registry.csv` is the flat, machine-readable registry — one row per
+country-episode, built directly from the curated `fact_checks/*.json` by
+`build_table.py`. Each row carries the policy type and label, fuel scope,
+in-force status, verified start/end dates, at-pump magnitudes (overall and per
+fuel, EUR/L), the general-retail flag, confidence, and source URLs. Downstream
+code should consume this file; regenerate it with `python build_table.py`.
 
 ## Reproduce the table
 
@@ -41,9 +42,10 @@ JSONs in [`fact_checks/`](fact_checks/) (stdlib only, no dependencies):
 python build_table.py
 ```
 
-This writes `output/app_registry_summary.tex` (a LaTeX summary table), the
-per-episode longtables `output/app_registry_{2022,2026}.tex`, and refreshes the
-markdown table below.
+This writes `output/registry.csv` (the flat machine-readable registry),
+`output/app_registry_summary.tex` (a LaTeX summary table), the per-episode
+longtables `output/app_registry_{2022,2026}.tex`, and refreshes the markdown
+table below.
 
 ## Provenance
 
