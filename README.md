@@ -1,19 +1,20 @@
 # gasresponses
 
+[![DOI](https://zenodo.org/badge/1252297311.svg)](https://doi.org/10.5281/zenodo.20428415)
+
 Cross-country registry of **fuel-price policy responses** during the 2022 and
-2026 European energy-price episodes — the donor-screening table used in the
-appendix of Forte, *Welfare Effects of the 2026 Italian Fuel-Excise Cut*.
+2026 European energy-price episodes.
 
 For each EU country and episode the registry records the type of retail
 fuel-price measure (excise/VAT cut, margin or price cap, targeted transfer,
 administered price regime, biofuel mandate, or none) and its at-pump magnitude.
-It is the basis for screening "clean" donor countries in that paper's
-synthetic-control pass-through estimates.
+It is designed for screening "clean" donor countries — those with no at-pump
+intervention during an event window — in pass-through and policy-evaluation work.
 
 ## Periods covered
 
 Each episode is anchored on the Italian excise-cut date and observed over a
-63-day pre / 45-day post window (the synthetic-control estimation window):
+63-day pre / 45-day post event window:
 
 - **2022 episode** — Russia/Ukraine energy-price spike. Italian cut: DL 21/2022,
   in force from **22 March 2022**. Observation window ≈ **18 January – 6 May 2022**.
@@ -40,9 +41,9 @@ JSONs in [`fact_checks/`](fact_checks/) (stdlib only, no dependencies):
 python build_table.py
 ```
 
-This writes `output/app_registry_summary.tex` (the LaTeX table the paper
-imports), the per-episode longtables `output/app_registry_{2022,2026}.tex`, and
-refreshes the markdown table below.
+This writes `output/app_registry_summary.tex` (a LaTeX summary table), the
+per-episode longtables `output/app_registry_{2022,2026}.tex`, and refreshes the
+markdown table below.
 
 ## Provenance
 
@@ -106,3 +107,20 @@ _At-pump magnitudes are absolute VAT-inclusive c/L changes (cuts and hikes both 
 Code under MIT (see `LICENSE`). The registry data are author elaboration on
 public national legal gazettes and ministry communications, reusable with
 attribution.
+
+## Citation
+
+If you use this registry, please cite it:
+
+```bibtex
+@misc{forte_gasresponses,
+  author       = {Forte, Giuseppe},
+  title        = {{gasresponses}: A Cross-Country Registry of European
+                  Fuel-Price Policy Responses (2022 and 2026 Episodes)},
+  year         = {2026},
+  doi          = {10.5281/zenodo.20428415},
+  howpublished = {\url{https://doi.org/10.5281/zenodo.20428415}},
+  note         = {Author elaboration on national legal gazettes and ministry
+                  communications}
+}
+```
