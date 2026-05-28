@@ -1,0 +1,23 @@
+{
+  "country": "SK",
+  "episode": "2022",
+  "fuel_scope": "none",
+  "verified_start_date": null,
+  "verified_end_date": null,
+  "verified_magnitude_eur_per_l": null,
+  "verified_magnitude_eur_per_l_petrol": null,
+  "verified_magnitude_eur_per_l_diesel": null,
+  "affects_general_retail": "no",
+  "primary_source_url": "https://www.teraz.sk/ekonomika/spotrebna-dan-na-benzin-a-naftu-sa-ne/871433-clanok.html",
+  "secondary_source_url": "https://spravy.rtvs.sk/2022/05/poslanci-schvalili-protiinflacny-balicek-pridavok-na-dieta-a-danovy-bonus-sa-zvysia/",
+  "confidence": "high",
+  "in_force_or_announced": "none_at_pump",
+  "policy_explanation": "Slovakia enacted no excise-duty cut, no VAT cut, no statutory retail-price cap, and no general consumer pump-price subsidy on petrol or diesel during 2022-2023 in response to Russia's invasion of Ukraine. Mineral-oil excise rates remained at EUR 514/1000 L for unleaded petrol (E5) and EUR 386/1000 L for diesel under Act 98/2004 Z.z. throughout the window, and the 20% standard VAT was unchanged. The Heger government's protiinflacny balicek adopted by parliament on 24 May 2022 (83/131 MPs) was a family-policy package (higher child allowance from EUR 25.88 to EUR 30 from Jul 2022 and EUR 40 from Jan 2023, higher tax bonus, EUR 60/month leisure vouchers for ages 5-18, one-off EUR 100 to vulnerable groups) and contained no fuel-tax or pump-price element. SaS Minister Sulik's proposals to cut VAT on fuel from 20% to 8% (worth roughly -0.18 to -0.19 EUR/L) and Finance Minister Matovic's counter-proposal of a 20 c/L state-plus-oil-company retail subsidy were both debated in the coalition March-May 2022 but neither was legislated; MoF cited EU VAT-directive constraints. The only enacted fuel-related measure was the sectoral 'Zelena nafta' scheme - a partial excise refund paid to registered agricultural primary producers (capped at EUR 32.03 M total, paid to 2,697 farmers in late 2022 via PPA call open 18 Aug - 19 Sep 2022). It does not affect the at-pump price faced by general retail consumers. The 2026 foreign-plate diesel surcharge / purchase-limit episode is a separate event four years later under the Fico government and is out of scope.",
+  "notes": "Excise rates source: Act 98/2004 Z.z. o spotrebnej dani z mineralneho oleja (https://www.zakonypreludi.sk/zz/2004-98); EUR 514/1000 L petrol E5 and EUR 386/1000 L diesel; VAT 20% standard (Act 222/2004 Z.z.). 'Zelena nafta 2022': EUR 32,028,473.27 paid to 2,697 applicants per Ministerstvo podohospodarstva SR (https://www.mpsr.sk/vyse-32-milionov-eur-za-zelenu-naftu-uz-maju-polnohospodari-na-uctoch/-40--19426/) and PPA call (https://www.sppk.sk/clanok/4540). Coalition fuel-tax debate (Sulik VAT cut to 8%; Matovic 20 c/L retail subsidy) reported by Pravda (https://ekonomika.pravda.sk/energetika/clanok/627863-sulik-to-s-nizsimi-danami-na-benzin-skusa-dalej-ak-to-matovic-akceptuje-zahlasuju-za-dan-z-ropy/) - neither adopted. Sectoral state-aid scheme SA.104461 (EUR 600 M, EU Commission IP/22/7229, Dec 2022, https://ec.europa.eu/commission/presscorner/detail/en/ip_22_7229) covered gas/electricity for energy-intensive firms, not retail road fuel. Tax Foundation 2022 EU gas-tax tracker confirms Slovakia not among the 11 member states that cut fuel taxes. Slovakia donor-eligible for synthetic-control: no domestic general-retail fuel tax/subsidy measure in 2022-2023. Prior fact-check (2026-05-11) reached same conclusion; this update adds primary-source citations and the Zelena nafta sectoral measure.",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "clean_donor": true,
+  "correction_to_thinkeuropa": null,
+  "policy_type": "N",
+  "policy_short_label": "No retail-affecting measure"
+}

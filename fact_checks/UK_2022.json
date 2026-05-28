@@ -1,0 +1,21 @@
+{
+  "country": "UK",
+  "episode": "2022",
+  "fuel_scope": "petrol_and_diesel",
+  "verified_start_date": "2022-03-23",
+  "verified_end_date": "2023-03-22",
+  "verified_magnitude_eur_per_l": -0.07,
+  "verified_magnitude_eur_per_l_petrol": -0.07,
+  "verified_magnitude_eur_per_l_diesel": -0.07,
+  "primary_source_url": "https://www.gov.uk/government/publications/fuel-duty-rates-2022-to-2023/fuel-duty-rates-2022-to-2023",
+  "secondary_source_url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10340/",
+  "confidence": "high",
+  "in_force_or_announced": "in_force",
+  "policy_explanation": "At the Spring Statement on 23 March 2022, in response to fuel-price spikes following Russia's invasion of Ukraine, the UK Chancellor announced a 5 pence per litre cut to the main rates of Fuel Duty on petrol and diesel (and a proportionate cut for other rebated/alternative fuels), taking effect from 18:00 on 23 March 2022 for an initial 12 months. The main rate on unleaded petrol and diesel fell from 57.95 p/L to 52.95 p/L. Statutory basis: Hydrocarbon Oil Duties Act 1979, as amended by the Excise Duties (Road Fuel Gases) (Reliefs) (Amendment) Order 2022 and Spring Finance Bill 2022 provisions. UK VAT at 20% applies on top of fuel duty at the pump, so the 5 p ex-VAT cut translates to a 6.0 p/L VAT-inclusive at-pump reduction. At the 2022 ECB annual average reference rate of 1 GBP = 1.17266 EUR (EUR/GBP = 0.85276), 6.0 p/L = approximately 0.0704 EUR/L for both petrol and diesel. The cut was subsequently extended by 12 months at Spring Budget 2023 (to 22 March 2024), so it remained in force throughout the 2022 - 2023 episode window.",
+  "notes": "Dates verified: announced and effective 23 March 2022 (18:00); legislated for 12 months to 22 March 2023; extended at Spring Budget 2023 (15 Mar 2023) for a further 12 months. Magnitude: 5p/L ex-VAT on main petrol/diesel duty; VAT-inclusive at-pump = 5 x 1.20 = 6.0 p/L. GBP/EUR conversion: ECB reference annual average 2022 = 0.85276 EUR per GBP -> GBP/EUR = 1.17266 (https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/gbp.xml). 6.0 p/L x 1.17266 = 7.036 EUR-cent/L ~= 0.070 EUR/L. Fiscal cost forecast GBP 2.4 bn in 2022/23 (HM Treasury Spring Statement 2022 policy costings). Pass-through to consumers in the UK has been estimated by the Competition and Markets Authority (CMA, 2023 road fuel market study) at close to full in the short run; the headline verified_magnitude reflects the statutory VAT-inclusive at-pump magnitude, not the realised pass-through.",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "affects_general_retail": true,
+  "policy_type": "E",
+  "policy_short_label": "5p Fuel Duty cut (Spring Statement 2022)"
+}

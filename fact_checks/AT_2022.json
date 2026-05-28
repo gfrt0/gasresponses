@@ -1,0 +1,21 @@
+{
+  "country": "AT",
+  "episode": "2022",
+  "fuel_scope": "none",
+  "verified_start_date": null,
+  "verified_end_date": null,
+  "verified_magnitude_eur_per_l": null,
+  "verified_magnitude_eur_per_l_petrol": null,
+  "verified_magnitude_eur_per_l_diesel": null,
+  "primary_source_url": "https://www.bruegel.org/dataset/national-policies-shield-consumers-rising-energy-prices",
+  "secondary_source_url": "https://www.bdo.at/en-gb/insights/2022/temporary-increase-in-the-commuter-allowance",
+  "confidence": "high",
+  "in_force_or_announced": "none_at_pump",
+  "policy_explanation": "Austria enacted no excise cut, VAT cut, price cap, or pump-price subsidy on petrol or diesel during 2022-2023. The relevant motor-fuel-cost response was a temporary 50% increase in the commuter lump-sum (Pendlerpauschale) and a quadrupling of the Pendlereuro (to EUR 2/km), passed by the Nationalrat on 27 Apr 2022 and in force 1 May 2022 - 30 Jun 2023; this operates through the income-tax system and does not change the at-pump price.",
+  "notes": "Donor-eligible for synthetic control: no domestic retail-fuel tax/subsidy measure in 2022-2023 per Bruegel tracker; Tax Foundation 2022 gas-tax data confirm unchanged Mineraloelsteuer. Pre-existing prior fact-check on file (2026-05-11) reached the same conclusion and additionally noted a narrow agro-diesel refund (7 c/L, farms only, Sep-Oct 2022) which is not a general retail measure. Academic pass-through studies of Germany's Tankrabatt use Austria as a no-treatment control. Sources searched: Bruegel national policies tracker, BDO Austria tax brief, oesterreich.gv.at, Tax Foundation, IMF Article IV 2022, EU Commission state-aid releases, Arbeiterkammer Salzburg.",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "affects_general_retail": "no",
+  "policy_type": "T",
+  "policy_short_label": "Pendlerpauschale increase (commuter transfer)"
+}

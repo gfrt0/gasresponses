@@ -1,0 +1,21 @@
+{
+  "country": "CY",
+  "episode": "2026_hormuz_oil_spike",
+  "fuel_scope": "petrol_and_diesel",
+  "verified_start_date": "2026-04-04",
+  "verified_end_date": "2026-06-30",
+  "verified_magnitude_eur_per_l": -0.085,
+  "verified_magnitude_eur_per_l_petrol": -0.099,
+  "verified_magnitude_eur_per_l_diesel": -0.071,
+  "primary_source_url": "https://cyprus-mail.com/2026/04/02/slight-delay-to-reduction-in-fuel-consumption-tax",
+  "secondary_source_url": "https://www.cbn.com.cy/article/127386/president-announces-eight-support-measures-worth-over-200m-for-the-economy",
+  "confidence": "high",
+  "in_force_or_announced": "in_force",
+  "policy_explanation": "In response to the Strait of Hormuz disruption and ensuing oil price spike, President Christodoulides announced (26 March 2026) a package of support measures including a temporary cut to the excise duty on motor fuels. Parliament's finance committee approved the bill on 2 April 2026; the reduction took effect from 4 April 2026 and runs through 30 June 2026. Excise cut is 8.33 c/L on petrol (unleaded 95) and 6 c/L on diesel (auto-diesel). Because Cyprus applies 19% VAT on top of excise, the pass-through to the VAT-inclusive pump price is 0.0833 x 1.19 = ~0.099 EUR/L for petrol and 0.06 x 1.19 = ~0.071 EUR/L for diesel. The package also cancelled a planned 9 c/L green-tax increase on fuels, zero-rated VAT on meat/poultry/fish, and extended reduced VAT on electricity. Note: an initial proposal to cut VAT on fuels was withdrawn after the European Commission warned VAT cuts on motor fuel would breach EU VAT directive; Cyprus opted for excise reductions instead.",
+  "notes": "Headline magnitude (-0.085 EUR/L) is the simple average of the VAT-inclusive petrol and diesel cuts; refer to the fuel-specific fields for the disaggregated values. Excise cuts are statutory and applied at the rack; the Cyprus Consumers' Association / competition watchdog (CPC) reported on 6 April 2026 that part of the subsidy was not fully passed through to consumers at some stations, but the statutory rate change itself is unambiguous. Fiscal cost estimated at ~EUR 18.6m through end-June.",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "affects_general_retail": true,
+  "policy_type": "E",
+  "policy_short_label": "Excise cut (Christodoulides 26 March 2026)"
+}

@@ -1,0 +1,23 @@
+{
+  "country": "ES",
+  "episode": "2022",
+  "fuel_scope": "petrol_and_diesel",
+  "verified_start_date": "2022-04-01",
+  "verified_end_date": "2022-12-31",
+  "verified_magnitude_eur_per_l": -0.2,
+  "verified_magnitude_eur_per_l_petrol": -0.2,
+  "verified_magnitude_eur_per_l_diesel": -0.2,
+  "primary_source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-4972",
+  "secondary_source_url": "https://www.hacienda.gob.es/es-ES/Prensa/En%20Portada/2022/Paginas/20220329-REBAJAS-FISCALES.aspx",
+  "tertiary_source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-22685",
+  "confidence": "high",
+  "in_force_or_announced": "in_force",
+  "no_earlier_2022_measure": "yes",
+  "policy_explanation": "Spain's 'bonificacion extraordinaria y temporal en el precio final de determinados productos energeticos' was a flat per-litre price discount applied at the pump to petrol, diesel, LPG, CNG/LNG and AdBlue, in response to fuel-price spikes following Russia's 24 February 2022 invasion of Ukraine. Mechanism (not an excise cut): retail stations applied a 0.20 EUR/L price reduction to the final at-pump price (VAT-inclusive) on every fuel sale; operators were reimbursed by the State via the Agencia Tributaria. The headline 0.20 EUR/L total was split as 0.15 EUR/L funded by the State and a mandatory 0.05 EUR/L 'colaboracion' contribution funded by the wholesale operadores petroliferos with significant market share (CEPSA, Repsol, BP). Statutory basis: Real Decreto-ley 6/2022 of 29 March 2022 (BOE 30 Mar 2022, Art. 15-20 and Title III), in force 1 April - 30 June 2022; extended to 30 September 2022 by RDL 11/2022 of 25 June 2022; extended to 31 December 2022 by RDL 14/2022 of 1 August 2022 / RDL 17/2022 and RDL 18/2022. From 1 January 2023 the universal 0.20 EUR/L rebate was discontinued; under RDL 20/2022 of 27 December 2022 (BOE 28 Dec 2022) the rebate was narrowed to the professional road transport sector (hauliers >7.5t MMA, public bus and taxi) at 0.20 EUR/L for Q1 2023 (1 Jan - 31 Mar 2023) and 0.10 EUR/L for Q2 2023 (1 Apr - 30 Jun 2023), claimed ex-post via AEAT rather than applied at the pump.",
+  "notes": "Headline verified_magnitude is -0.20 EUR/L VAT-inclusive (the discount was applied to the final at-pump price including all taxes), uniform across petrol and diesel, constant over the entire 1 Apr - 31 Dec 2022 episode window (275 days). Of this, 0.15 EUR/L is State-funded and 0.05 EUR/L is funded by wholesale oil operators with significant market share (mandatory 'colaboracion'). Fiscal cost approx EUR 6 bn (State share) over Apr-Dec 2022. No fuel-tax or rebate measure was in force during 1 Jan - 31 March 2022, so ES is a clean pre-invasion donor for the Italian 22 March 2022 treatment window. Note: the universal at-pump rebate ended 31 Dec 2022; the 2023 successor (RDL 20/2022) is a targeted ex-post transfer to professional hauliers/transport, not a universal at-pump price intervention, and is excluded from the 2022 episode headline magnitude. Statutory chain in BOE: RDL 6/2022 (BOE-A-2022-4972), RDL 11/2022 (BOE-A-2022-10557), RDL 14/2022 (BOE-A-2022-12925), RDL 20/2022 (BOE-A-2022-22685).",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "affects_general_retail": true,
+  "policy_type": "E",
+  "policy_short_label": "Bonificacion extraordinaria (at-pump per-litre subsidy)"
+}

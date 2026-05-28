@@ -1,0 +1,21 @@
+{
+  "country": "LT",
+  "episode": "2026",
+  "fuel_scope": "diesel_only",
+  "verified_start_date": "2026-04-16",
+  "verified_end_date": "2026-06-15",
+  "verified_magnitude_eur_per_l": -0.06,
+  "primary_source_url": "https://www.vmi.lt/evmi/akcizu-pakeitimai-nuo-2026-m.",
+  "secondary_source_url": "https://www.lrt.lt/en/news-in-english/19/2898225/lithuania-temporarily-cuts-diesel-tax-to-ease-fuel-price-surge",
+  "confidence": "high",
+  "in_force_or_announced": "in_force",
+  "policy_explanation": "Seimas approved 14 April 2026, President Nauseda signed 15 April, in force from 16 April 2026 (VMI protocol effective 09:00). Fixed component cut from EUR 500 to EUR 450 per 1000 L (-EUR 0.05/L pre-VAT ~ -EUR 0.06/L VAT-inclusive); total excise post-cut EUR 503.60/1000 L. Diesel only (standard + agricultural marked); petrol rates unchanged.",
+  "notes": "Seimas approved 14 April 2026, President Nauseda signed 15 April, in force from 16 April 2026 (VMI protocol effective 09:00). Fixed component cut from EUR 500 to EUR 450 per 1000 L (-EUR 0.05/L pre-VAT ~ -EUR 0.06/L VAT-inclusive); total excise post-cut EUR 503.60/1000 L. Diesel only (standard + agricultural marked); petrol rates unchanged. Reverts 16 June 2026.",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-04-26",
+  "correction_to_thinkeuropa": "Start date corrected from 3 April 2026 (cabinet vote announcement) to 16 April 2026 (actual VMI in-force date). Means LT was a CLEAN donor for our 23 March - 13 April 2026 weekly observations, contaminated only from the 20 April observation onwards.",
+  "policy_type": "E",
+  "policy_short_label": "Excise fixed-component cut (16 April 2026)",
+  "verified_magnitude_eur_per_l_petrol": null,
+  "verified_magnitude_eur_per_l_diesel": null
+}

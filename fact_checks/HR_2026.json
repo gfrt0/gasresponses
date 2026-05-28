@@ -1,0 +1,21 @@
+{
+  "country": "HR",
+  "episode": "2026",
+  "fuel_scope": "petrol_and_diesel",
+  "verified_start_date": "2026-03-10",
+  "verified_end_date": "2026-04-20",
+  "verified_magnitude_eur_per_l": -0.11,
+  "verified_magnitude_eur_per_l_petrol": -0.09,
+  "verified_magnitude_eur_per_l_diesel": -0.13,
+  "primary_source_url": "https://vlada.gov.hr/ogranicavamo-cijene-goriva-i-stitimo-standard-hrvatskih-gradjana/46302",
+  "secondary_source_url": "https://www.croatiaweek.com/croatia-fuel-price-caps-iran-war-oil-market/",
+  "confidence": "high",
+  "in_force_or_announced": "in_force",
+  "policy_explanation": "Following the Strait-of-Hormuz oil-price spike, Croatia's Government (152nd extraordinary session, 9 March 2026) tightened its standing bi-weekly Uredba o utvrđivanju najviših maloprodajnih cijena naftnih derivata, capping Eurosuper 95 at EUR 1.50/L and Eurodiesel at EUR 1.55/L for 10-23 March, and cut diesel excise by EUR 20/1,000 L to EUR 386.13/1,000 L (-EUR 0.02/L). The cap regime was rolled forward bi-weekly through 20 April 2026 (caps EUR 1.66/L petrol, EUR 1.85/L diesel in the final extension); estimated consumer relief vs uncontrolled retail prices was approximately EUR 0.09/L for petrol and EUR 0.13/L for diesel.",
+  "notes": "Croatia operates a permanent maximum-retail-price decree refreshed every 14 days; the 2026 Hormuz response was delivered within that mechanism plus a discrete diesel-excise cut (-EUR 0.02/L). Retail margin separately capped (EUR 0.1545/L petrol & diesel, EUR 0.1045/L diesel in the April extension). The 0.16 EUR/L diesel subsidy referenced in earlier notes was targeted to public-transport operators (8M EUR envelope) and does NOT affect general retail. After 20 April 2026, bi-weekly decrees continued but at progressively looser caps reflecting falling oil prices; treated as effective end of the emergency tightening.",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "affects_general_retail": true,
+  "policy_type": "M",
+  "policy_short_label": "Tightened bi-weekly retail price cap"
+}

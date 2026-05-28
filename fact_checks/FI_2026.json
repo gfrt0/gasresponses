@@ -1,0 +1,20 @@
+{
+  "country": "FI",
+  "episode": "2026",
+  "fuel_scope": "petrol_and_diesel",
+  "verified_start_date": "2026-01-01",
+  "verified_end_date": null,
+  "verified_magnitude_eur_per_l_petrol": -0.027,
+  "verified_magnitude_eur_per_l_diesel": -0.024,
+  "primary_source_url": "https://www.vero.fi/en/About-us/newsroom/changes-in-taxation/changes-to-the-excise-duty-2026/",
+  "secondary_source_url": "https://www.iltalehti.fi/politiikka/a/6a85a16b-11a0-47f7-b6fb-6044836807b7",
+  "confidence": "high",
+  "in_force_or_announced": "in_force",
+  "policy_explanation": "Finland cut the CO2 component of liquid-fuel excise duty from 1 January 2026 by lowering the CO2 base value from EUR 62.00 to EUR 51.00 per tonne (first of two stages). At-pump effect approximately -2.7 c/L petrol and -2.4 c/L diesel, in force throughout the 1 Jan - 3 May 2026 window. The measure is permanent (no announced end date) and small in magnitude relative to typical donor-treatment contrast.",
+  "notes": "Finland cut the CO2 component of liquid-fuel excise duty from 1 January 2026 by lowering the CO2 base value from EUR 62.00 to EUR 51.00 per tonne (first of two stages). At-pump effect approximately -2.7 c/L petrol and -2.4 c/L diesel, in force throughout the 1 Jan - 3 May 2026 window. The measure is permanent (no announced end date) and small in magnitude relative to typical donor-treatment contrast. FI is therefore CONTAMINATED as a donor for any 2026 treatment-window analysis unless the cut is partialled out (e.g. via country fixed effects with pre/post adjustment).",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-11",
+  "policy_type": "E",
+  "policy_short_label": "CO₂ excise component cut (EUR 62→51/t)",
+  "verified_magnitude_eur_per_l": null
+}

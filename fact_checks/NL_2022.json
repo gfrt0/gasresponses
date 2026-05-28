@@ -1,0 +1,21 @@
+{
+  "country": "NL",
+  "episode": "2022",
+  "fuel_scope": "petrol_and_diesel",
+  "verified_start_date": "2022-04-01",
+  "verified_end_date": "2023-06-30",
+  "verified_magnitude_eur_per_l": -0.209,
+  "verified_magnitude_eur_per_l_petrol": -0.209,
+  "verified_magnitude_eur_per_l_diesel": -0.134,
+  "primary_source_url": "https://www.rijksoverheid.nl/onderwerpen/koopkracht/lagere-accijns-op-brandstof",
+  "secondary_source_url": "https://www.rijksfinancien.nl/belastingplan-memorie-van-toelichting/2023/d17e5185",
+  "confidence": "high",
+  "in_force_or_announced": "in_force",
+  "policy_explanation": "The Netherlands cut fuel excise (accijns) by 21% from 1 April 2022 in response to fuel-price spikes after Russia's invasion of Ukraine. The excise tariff was reduced by 17.3 c/L on unleaded petrol, 11.1 c/L on diesel, and 4.1 c/L on LPG. Statutory basis: Wet aanvullende fiscale koopkrachtmaatregelen 2022. Including the 21% VAT levied on top of the excise tariff, the theoretical at-pump VAT-inclusive relief was approximately 20.9 c/L petrol (0.173 x 1.21), 13.4 c/L diesel (0.111 x 1.21), and 5.0 c/L LPG (0.041 x 1.21). The measure was originally scheduled to expire on 31 Dec 2022 but was extended at the full level through 30 Jun 2023 via Belastingplan 2023 (sec. 4.25); from 1 Jul 2023 the reduction was halved (petrol cut narrowed to ~8.6 c/L, diesel ~5.5 c/L excise-only), and indexation was frozen for 2023.",
+  "notes": "Headline verified_magnitude uses the petrol VAT-inclusive figure (0.209 EUR/L); per-fuel fields populated separately. LPG cut 0.041 EUR/L excise (~0.050 EUR/L VAT-incl) not in headline. Full-magnitude window 1 Apr 2022 - 30 Jun 2023; halved magnitude 1 Jul 2023 - 31 Dec 2023 (subsequent extensions through 2026 outside this episode). Pass-through to pump prices imperfect; see CPB/Ministry of Finance follow-up study (rijksfinancien.nl 'Vervolgonderzoek grenseffecten verlaging brandstofaccijns').",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "affects_general_retail": true,
+  "policy_type": "E",
+  "policy_short_label": "Excise cut 21% (1 April 2022)"
+}

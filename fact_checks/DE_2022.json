@@ -1,0 +1,21 @@
+{
+  "country": "DE",
+  "episode": "2022",
+  "fuel_scope": "petrol_and_diesel",
+  "verified_start_date": "2022-06-01",
+  "verified_end_date": "2022-08-31",
+  "verified_magnitude_eur_per_l": -0.352,
+  "verified_magnitude_eur_per_l_petrol": -0.352,
+  "verified_magnitude_eur_per_l_diesel": -0.167,
+  "primary_source_url": "https://www.bundestag.de/dokumente/textarchiv/2022/kw20-de-energiesteuersenkungsgesetz-894664",
+  "secondary_source_url": "https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Steuern/energie-sofortprogramm-und-entlastungspraemie.html",
+  "confidence": "high",
+  "in_force_or_announced": "in_force",
+  "policy_explanation": "Germany's Energiesteuersenkungsgesetz ('Tankrabatt') temporarily cut the fuel excise (Energiesteuer) for three months from 1 June to 31 August 2022, in response to fuel-price spikes following Russia's invasion of Ukraine. Excise was reduced by 29.55 c/L on petrol (Super E10) and 14.04 c/L on diesel; including the 19% VAT on the foregone excise, the theoretical at-pump relief was approximately 35.2 c/L petrol and 16.7 c/L diesel. Pass-through studies (RWI, ifo) estimate consumers actually received about 71% of the petrol cut and 87% of the diesel cut on average.",
+  "notes": "Statutory basis: Energiesteuersenkungsgesetz, promulgated in BGBl. I on 27 May 2022, in force 1 Jun - 31 Aug 2022. Petrol excise reduced from 65.45 to 35.90 c/L; diesel from 47.04 to 33.00 c/L (EU minima). Fiscal cost approx EUR 3.15 bn. No earlier 2022 fuel-tax measure was in force during 1 Jan - 31 May 2022. Headline verified_magnitude uses the petrol VAT-inclusive figure (0.352 EUR/L); per-fuel fields populated separately.",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "affects_general_retail": true,
+  "policy_type": "E",
+  "policy_short_label": "Tankrabatt (Energiesteuersenkungsgesetz)"
+}

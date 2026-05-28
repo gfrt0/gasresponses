@@ -1,0 +1,21 @@
+{
+  "country": "CZ",
+  "episode": "2022",
+  "fuel_scope": "petrol_and_diesel",
+  "verified_start_date": "2022-06-01",
+  "verified_end_date": "2022-09-30",
+  "verified_magnitude_eur_per_l": -0.074,
+  "verified_magnitude_eur_per_l_petrol": -0.074,
+  "verified_magnitude_eur_per_l_diesel": -0.074,
+  "primary_source_url": "https://www.zakonyprolidi.cz/cs/2022-131",
+  "secondary_source_url": "https://danovky.cz/en/news/detail/1024",
+  "confidence": "high",
+  "in_force_or_announced": "in_force",
+  "policy_explanation": "Act No. 131/2022 Sb. amended the Excise Tax Act to temporarily cut the excise duty on motor petrol from 12.84 to 11.34 CZK/L and on diesel from 9.95 to 8.45 CZK/L, i.e. by 1.50 CZK/L for both fuels, in force 1 Jun – 30 Sep 2022. Because the 21% VAT is levied on the excise-inclusive price, the pump-price reduction equals 1.50 x 1.21 = 1.815 CZK/L = 0.074 EUR/L at the 2022 CNB annual average of 24.565 CZK/EUR. In parallel, Czechia made the biofuel blending mandates voluntary from 1 July 2022 (previously 4.1% in petrol, 6% in diesel by energy); this additional measure is excluded from the headline magnitude, which reflects only the excise cut.",
+  "notes": "Excise rates in CZK/1000 L: petrol 12,840 -> 11,340; diesel 9,950 -> 8,450 (Act 131/2022 Sb.). Green-diesel refund rate also cut from 8.50 to 7.30 CZK/L. VAT rate 21% unchanged. FX source: Czech National Bank annual cumulative average EUR/CZK 2022 = 24.565 (https://www.cnb.cz/en/financial-markets/foreign-exchange-market/central-bank-exchange-rate-fixing/central-bank-exchange-rate-fixing/year_average.html?year=2022). Net-of-VAT magnitude = 0.0611 EUR/L; VAT-inclusive magnitude = 0.0739 EUR/L (reported). Biofuel blending mandate suspension: see https://www.epure.org/wp-content/uploads/2022/10/221011-DEF-REP-Overview-of-biofuels-policies-and-markets-across-the-EU-October-2022.pdf.",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "affects_general_retail": true,
+  "policy_type": "E",
+  "policy_short_label": "Act No. 131/2022 Sb. excise cut"
+}

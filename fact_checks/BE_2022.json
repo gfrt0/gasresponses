@@ -1,0 +1,21 @@
+{
+  "country": "BE",
+  "episode": "2022",
+  "fuel_scope": "petrol_and_diesel",
+  "verified_start_date": "2022-03-19",
+  "verified_end_date": "2023-03-31",
+  "verified_magnitude_eur_per_l": -0.175,
+  "verified_magnitude_eur_per_l_petrol": -0.175,
+  "verified_magnitude_eur_per_l_diesel": -0.175,
+  "primary_source_url": "https://financien.belgium.be/nl/douane_accijnzen/ondernemingen/accijnzen/cliquet-systeem/2022-2023/algemene-context",
+  "secondary_source_url": "https://etaamb.openjustice.be/fr/arrete-royal-du-16-mars-2022_n2022031247.html",
+  "confidence": "high",
+  "in_force_or_announced": "in_force",
+  "policy_explanation": "Temporary cut to the special excise on petrol and diesel of 144.6281 EUR/1000 L excl. VAT (=175 EUR/1000 L incl. 21% VAT, i.e. -17.5 c/L at the pump), effective 19 March 2022 (Royal Decree of 16 March 2022). Combined with a reverse-cliquet ('cliquet inverse'): whenever the maximum pump price dropped below 1.70 EUR/L, the special excise was automatically raised by half of the (ex-VAT) price decline, gradually clawing back the cut. Initial sunset 30 Sep 2022, extended to 31 March 2023.",
+  "notes": "Full -17.5 c/L at-pump cut held for both fuels through spring/summer 2022. Via the cliquet, petrol excise returned to the 1 Jan 2022 (pre-crisis) level by November 2022; diesel only returned to pre-crisis level in April 2023. Bruegel's 2022-03-01 start date is incorrect; legal entry into force was 2022-03-19. Source: FPS Finance (FOD Financiën / SPF Finances).",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "affects_general_retail": "yes",
+  "policy_type": "E",
+  "policy_short_label": "Special excise cut + cliquet inverse claw-back"
+}

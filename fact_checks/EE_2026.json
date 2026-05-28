@@ -1,0 +1,20 @@
+{
+  "country": "EE",
+  "episode": "2026",
+  "fuel_scope": "none",
+  "verified_start_date": null,
+  "verified_end_date": null,
+  "verified_magnitude_eur_per_l_petrol": 0.0,
+  "verified_magnitude_eur_per_l_diesel": 0.0,
+  "primary_source_url": "https://valitsus.ee/en/news/government-cancels-planned-rise-excise-duties-energy-carriers",
+  "secondary_source_url": "https://www.riigikogu.ee/en/sitting-reviews/a-bill-on-the-cancellation-of-excise-duty-increases-passed-the-first-reading-in-the-riigikogu/",
+  "confidence": "low",
+  "in_force_or_announced": "none",
+  "policy_explanation": "No fuel-tax cut, retail subsidy, or price cap was enacted in Estonia during the 2026-01-01 to 2026-12-31 window in response to the Strait of Hormuz / Middle East oil price spike. The Estonian government cancelled the previously-legislated 1 May 2026 excise-duty INCREASES (gasoline 591->621 EUR/1000L, diesel 428->459 EUR/1000L) via a Riigikogu bill in March-April 2026, citing IEA fuel-market stabilisation and Middle East crisis price pressure; this is a hike-cancellation (status-quo maintenance), not a cut relative to the pre-crisis price level.",
+  "notes": "No fuel-tax cut, retail subsidy, or price cap was enacted in Estonia during the 2026-01-01 to 2026-12-31 window in response to the Strait of Hormuz / Middle East oil price spike. The Estonian government cancelled the previously-legislated 1 May 2026 excise-duty INCREASES (gasoline 591->621 EUR/1000L, diesel 428->459 EUR/1000L) via a Riigikogu bill in March-April 2026, citing IEA fuel-market stabilisation and Middle East crisis price pressure; this is a hike-cancellation (status-quo maintenance), not a cut relative to the pre-crisis price level. Diesel excise remained at 428 EUR/1000L and petrol at 591 EUR/1000L throughout the window per Estonian Tax and Customs Board (https://www.emta.ee/en/business-client/taxes-and-payment/excise-duties/fuel-and-electricity). VAT remained at the 2024-raised rate of 22% (verify against Riigi Teataja Value Added Tax Act). Business groups (transport/logistics/fuel sector) and EKRE proposed a 3-month diesel-excise reduction to the EU minimum (330 EUR/1000L); Finance Minister Keldo and the Riigikogu Financial Commission rejected this in April-May 2026 (https://news.err.ee/1610010574/estonia-has-no-plans-to-temporarily-lower-excise-duty-on-diesel, https://news.err.ee/1609989957/business-groups-seek-eu-minimum-for-diesel-excise-in-estonia). EE is a clean donor (no treatment) for the 2026 episode. Confidence='low' per HARD RULE 3 (fuel_scope='none' => confidence='low'), though the underlying evidence of policy inaction is itself high-confidence.",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "policy_type": "N",
+  "policy_short_label": "Cancelled pre-legislated diesel hike; rates unchanged",
+  "verified_magnitude_eur_per_l": null
+}

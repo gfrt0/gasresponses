@@ -1,0 +1,21 @@
+{
+  "country": "PL",
+  "episode": "2022",
+  "fuel_scope": "petrol_and_diesel",
+  "verified_start_date": "2022-02-01",
+  "verified_end_date": "2022-12-31",
+  "verified_magnitude_eur_per_l": -0.198,
+  "verified_magnitude_eur_per_l_petrol": -0.198,
+  "verified_magnitude_eur_per_l_diesel": -0.196,
+  "primary_source_url": "https://www.gov.pl/web/finanse/tarcza-antyinflacyjna-przedluzona",
+  "secondary_source_url": "https://www.paliwa.pl/strona-startowa/archiwum/od-dzis-obowiazuje-nizsza-akcyza-na-paliwa-21479",
+  "confidence": "high",
+  "in_force_or_announced": "in_force",
+  "policy_explanation": "Poland's 'Tarcza Antyinflacyjna' (Anti-Inflation Shield) responded to fuel-price spikes following Russia's invasion of Ukraine with two stacked motor-fuel measures. (1) Excise duty on petrol, diesel, biocomponents and LPG was reduced toward the EU minimum from 20 Dec 2021 through 31 Dec 2022 (ustawa z dnia 9 grudnia 2021 r. o zmianie ustawy o podatku akcyzowym, Dz.U. 2021 poz. 2349): petrol cut from PLN 1542 to PLN 1413/1000 L (-0.129 PLN/L) and diesel from PLN 1171 to PLN 1104/1000 L (-0.067 PLN/L) for 1 Jan - 31 Dec 2022. (2) VAT on motor petrol, diesel and autogas LPG was cut from 23% to 8% from 1 Feb 2022 (Tarcza Antyinflacyjna 2.0, ustawa z 13 stycznia 2022 r.), initially through 31 Jul 2022, then extended through 31 Dec 2022; both VAT and excise reverted to standard rates on 1 Jan 2023. At average 2022 Polish pump prices (~6.50 PLN/L petrol gross, ~7.00 PLN/L diesel gross), the combined VAT-plus-excise theoretical at-pump relief was approximately 0.93 PLN/L on petrol and 0.92 PLN/L on diesel; converted at the NBP 2022 annual-average rate of 4.6883 PLN/EUR, this is ~0.198 EUR/L petrol and ~0.196 EUR/L diesel (VAT-inclusive).",
+  "notes": "Statutory basis: (i) excise reduction by ustawa z 9 grudnia 2021 r. (Dz.U. 2021 poz. 2349), originally in force 20 Dec 2021 - 31 May 2022, extended to 31 Jul 2022 and then to 31 Dec 2022; (ii) VAT cut to 8% on motor fuels by ustawa z 13 stycznia 2022 r. (Tarcza Antyinflacyjna 2.0), in force 1 Feb 2022 - 31 Jul 2022, extended through 31 Dec 2022. Both lapsed 1 Jan 2023 (VAT returned to 23% on petrol/diesel/LPG; excise returned to standard PLN 1542/1000 L petrol and PLN 1171/1000 L diesel). Polish industry coverage of expiry (Interia Motoryzacja) corroborates magnitude: petrol expected to rise +>0.90 PLN/L and diesel +>1.00 PLN/L on 1 Jan 2023 once both VAT and excise normalised (PKN Orlen's wholesale-price cut on 31 Dec 2022 masked much of the increase at the pump). Exchange-rate conversion uses NBP 2022 annual-average reference rate 1 EUR = 4.6883 PLN (Tabela A, NBP). Headline verified_magnitude reports petrol VAT-inclusive figure. Supersedes prior fact-check which used a 2022-07-31 end date - the shield was extended twice and ran through 2022-12-31.",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "affects_general_retail": true,
+  "policy_type": "E+V",
+  "policy_short_label": "Tarcza Antyinflacyjna (excise + VAT cuts)"
+}

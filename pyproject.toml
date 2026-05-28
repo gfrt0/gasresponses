@@ -1,0 +1,16 @@
+[project]
+name = "gasresponses"
+version = "0.1.0"
+description = "Cross-country fuel-price policy-response registry (2022 & 2026 energy episodes)"
+requires-python = ">=3.11"
+# The table build (build_table.py) uses the standard library only.
+dependencies = []
+
+[project.optional-dependencies]
+# Needed only to re-run the provenance scrapers in provenance/ (not the table build).
+provenance = [
+    "pandas>=2.2",
+    "openpyxl>=3.1",
+    "requests>=2.32",
+    "json5>=0.9",
+]

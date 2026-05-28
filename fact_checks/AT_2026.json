@@ -1,0 +1,21 @@
+{
+  "country": "AT",
+  "episode": "2026",
+  "fuel_scope": "petrol_and_diesel",
+  "verified_start_date": "2026-04-02",
+  "verified_end_date": "2026-12-31",
+  "verified_magnitude_eur_per_l": -0.1,
+  "verified_magnitude_eur_per_l_petrol": -0.1,
+  "verified_magnitude_eur_per_l_diesel": -0.1,
+  "primary_source_url": "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/nachrichten-der-bundesregierung/2026/03/preis-fuer-diesel-und-benzin-wird-um-rund-10-cent-pro-liter-sinken.html",
+  "secondary_source_url": "https://www.bmwet.gv.at/Presse/AktuellePressemeldungen/Spritpreisbremse.html",
+  "confidence": "high",
+  "in_force_or_announced": "in_force",
+  "policy_explanation": "Austria's 'Spritpreisbremse' combines a 5 cent/L cut to the Mineraloelsteuer (excise) on petrol and diesel with a ~5 cent/L margin cap along the supply chain via a Preisgesetz amendment, targeting a combined at-pump reduction of approximately 10 cents/L for both Euro-Super E10 and Diesel B7 (Bundeskanzleramt, 11 Mar 2026; BMWET ordinances effective 1 Apr 2026, price cut from 2 Apr 12:00). Trigger: crude prices rising >30% within two months per the Oil Bulletin, activated by the Iran/Hormuz shock from 28 Feb 2026.",
+  "notes": "Parliament approved both legislative components on 25 Mar 2026 (Parlament Budgetdienst analysis: https://www.parlament.gv.at/fachinfos/budgetdienst/Massnahmen-zur-Daempfung-der-Treibstoffpreise). Measures are temporary, expiring 31 Dec 2026. Treatment is identical for petrol and diesel. Government communicates 'rund 10 Cent' as the realised at-pump effect; mechanically a 5 c MOeSt cut plus 5 c net-price margin cap grossed up for 20% VAT would yield ~12 c/L, but the headline ~10 c/L is the officially announced at-pump figure and is used here. Parlament Budgetdienst projects ~0.2 pp inflation reduction from the 10 c/L cut.",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "affects_general_retail": "yes",
+  "policy_type": "E+M",
+  "policy_short_label": "Spritpreisbremse (excise cut + margin cap)"
+}

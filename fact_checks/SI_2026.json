@@ -1,0 +1,21 @@
+{
+  "country": "SI",
+  "episode": "2026",
+  "fuel_scope": "petrol_and_diesel",
+  "verified_start_date": "2026-03-10",
+  "verified_end_date": "2026-12-31",
+  "verified_magnitude_eur_per_l": -0.0589,
+  "verified_magnitude_eur_per_l_petrol": -0.0589,
+  "verified_magnitude_eur_per_l_diesel": 0.0,
+  "primary_source_url": "https://www.gov.si/en/news/2026-03-18-the-government-will-further-reduce-duties-and-mitigate-the-increase-in-the-prices-of-petroleum-products/",
+  "secondary_source_url": "https://www.energetika-portal.si/podrocja/energetika/cene-naftnih-derivatov/regulirane-cene-naftnih-derivatov/",
+  "confidence": "high",
+  "in_force_or_announced": "in_force",
+  "policy_explanation": "In response to the 2026 oil-price spike (Middle East / Strait of Hormuz tensions), the Government of Slovenia (i) cut the excise duty (trosarina) on unleaded petrol NMB-95 from 0.47457 EUR/L to 0.42625 EUR/L (-0.04832 EUR/L pre-VAT, equivalent to approximately 0.0589 EUR/L including 22% VAT), effective with the regular price adjustment on 10 March 2026; (ii) kept diesel and heating-oil excise at the EU minima already in force (diesel: 0.33000 EUR/L; heating oil: 0.07875 EUR/L) - no further statutory cut was possible for diesel; (iii) temporarily abolished and later partially reintroduced the CO2 environmental tax (from 12 May 2026 reintroduced at 25.90 EUR/t CO2); (iv) maintained/extended the Uredba o oblikovanju cen dolocenih naftnih derivatov price-cap regime with retailer margins capped at approximately 0.0994 EUR/L (petrol) and 0.0983 EUR/L (diesel); (v) amended the Uredba effective 20 March 2026 to switch price adjustments from a 14-day to a weekly cycle and to end the motorway/expressway exemption (motorway stations brought back into the regulated regime); (vi) released up to 30 million litres of diesel from strategic reserves and imposed a daily retail cap of 50 L per individual and 200 L per legal entity.",
+  "notes": "Headline verified_magnitude is the petrol excise cut VAT-inclusive (0.04832 x 1.22 = 0.0589 EUR/L). Diesel received no direct excise cut in 2026 because the rate was already at the EU minimum 0.33 EUR/L; relief on diesel operated through the binding retail price cap and margin cap rather than excise. The Uredba o oblikovanju cen dolocenih naftnih derivatov is the principal legal instrument (Uradni list RS, no. 51/24, 58/24, 64/24 and subsequent 2025-2026 amendments; PISRS id URED8597). Maximum regulated retail price on 10 March 2026 was 1.466 EUR/L petrol and 1.528 EUR/L diesel; by 12 May 2026 ceilings were 1.683 EUR/L (NMB-95) and 1.734 EUR/L (diesel).",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "affects_general_retail": true,
+  "policy_type": "E",
+  "policy_short_label": "Excise duty cut on petrol (NMB-95)"
+}

@@ -1,0 +1,21 @@
+{
+  "country": "DK",
+  "episode": "2026",
+  "fuel_scope": "none",
+  "verified_start_date": null,
+  "verified_end_date": null,
+  "verified_magnitude_eur_per_l": 0.0,
+  "affects_general_retail": false,
+  "primary_source_url": "https://fdm.dk/nyheder/nyt-om-trafik-og-biler/her-er-de-nye-regler-afgifter-satser-og-takster-for-bilisterne-i-2026",
+  "secondary_source_url": "https://www.dr.dk/nyheder/politik/folketingsvalg/benzin-og-diesel-braender-sig-ind-i-valgkampen-borgerlige-partier-kraever-billigere-braendstof",
+  "confidence": "high",
+  "in_force_or_announced": "none",
+  "policy_explanation": "DK is a clean donor: no enacted petrol/diesel excise cut, VAT cut, retail subsidy, price cap, or rebate was in force during 1 Jan 2026 - 3 May 2026. The only motor-fuel tax change at 1 Jan 2026 is the routine annual inflation indexation (a marginal increase, not a cut: ~DKK 39/year extra for a 20,000 km/year petrol driver, ~DKK 21 for diesel).",
+  "notes": "DK is a clean donor: no enacted petrol/diesel excise cut, VAT cut, retail subsidy, price cap, or rebate was in force during 1 Jan 2026 - 3 May 2026. The only motor-fuel tax change at 1 Jan 2026 is the routine annual inflation indexation (a marginal increase, not a cut: ~DKK 39/year extra for a 20,000 km/year petrol driver, ~DKK 21 for diesel). During the spring 2026 election campaign, Venstre (Mar 2026) and Dansk Folkeparti proposed cutting petrol/diesel excise to the EU minimum (DKK 2.67/L petrol, DKK 2.46/L diesel) for the remainder of 2026; these are campaign proposals only and had not been enacted as of 3 May 2026. A separate electricity excise cut to ~1 ore/kWh (Bill L 24, in force 2026-2027) applies to electricity only and does not affect petrol/diesel pump prices.",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "policy_type": "N",
+  "policy_short_label": "No measure (declined)",
+  "verified_magnitude_eur_per_l_petrol": null,
+  "verified_magnitude_eur_per_l_diesel": null
+}

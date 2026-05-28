@@ -1,0 +1,21 @@
+{
+  "country": "EE",
+  "episode": "2022",
+  "fuel_scope": "diesel_only",
+  "verified_start_date": "2022-01-01",
+  "verified_end_date": "2023-04-30",
+  "verified_magnitude_eur_per_l": 0.1452,
+  "verified_magnitude_eur_per_l_petrol": 0.0,
+  "verified_magnitude_eur_per_l_diesel": 0.1452,
+  "primary_source_url": "https://news.err.ee/1608353091/government-approves-one-year-extension-of-coronavirus-fuel-excise-duty-cuts",
+  "secondary_source_url": "https://www.riigiteataja.ee/akt/114122021001",
+  "confidence": "high",
+  "in_force_or_announced": "in_force",
+  "policy_explanation": "Estonia did NOT introduce any new motor-fuel excise cut or rebate in response to Russia's invasion of Ukraine. The only diesel-side relief active during 2022 was the pre-existing COVID-era reduction of the diesel excise from EUR 493 to EUR 372 per 1,000 litres (a 0.121 EUR/L excise cut; 0.1452 EUR/L VAT-inclusive at the 20% standard rate), originally introduced 1 May 2020 and extended by the Estonian government on 28 September 2021 (pre-invasion) through 30 April 2023 via the Alcohol, Tobacco, Fuel and Electricity Excise Duty Act amendment promulgated in Riigi Teataja on 14 December 2021. Petrol (unleaded) excise was unchanged throughout 2022 at EUR 563/1,000 L (0.563 EUR/L). The Estonian government and Finance Minister Jurgen Ligi explicitly rejected proposals in spring 2022 to further cut motor-fuel excise; Estonia's invasion-response energy measures targeted electricity, natural gas, and district heating (network-tariff cuts and household subsidies for sub-median income consumers), not motor fuels.",
+  "notes": "Diesel excise rate timeline (EUR/1,000 L): pre-COVID 493; from 1 May 2020 reduced to 372; extended at 372 through 30 April 2023 by the Sep 2021 government decision and Dec 2021 statutory amendment (Riigi Teataja 14.12.2021); originally scheduled to rise to 399 on 1 May 2023, but a subsequent 2023 Riigikogu Act delayed each scheduled step by one year, so the rate to 399 only took effect 1 May 2024. Petrol excise held at 563 EUR/1,000 L throughout 2022-2023. VAT was 20% throughout 2022-2023 (rose to 22% on 1 Jan 2024). Headline verified_magnitude reports the diesel-only at-pump excise gap relative to the pre-COVID 493 statutory rate, VAT-inclusive: (0.493 - 0.372) * 1.20 = 0.1452 EUR/L. Petrol field is zero because no petrol-side measure existed. The 2022 'response' is best characterised as a non-action / status-quo extension rather than a new Tankrabatt-style cut; the pre-invasion extension means EE is NOT a clean policy donor for diesel in 2022 but IS a clean donor for petrol.",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "affects_general_retail": true,
+  "policy_type": "E",
+  "policy_short_label": "Diesel excise hike (1 May 2022; routine end of COVID relief)"
+}

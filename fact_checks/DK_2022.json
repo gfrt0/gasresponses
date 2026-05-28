@@ -1,0 +1,21 @@
+{
+  "country": "DK",
+  "episode": "2022",
+  "fuel_scope": "petrol_and_diesel",
+  "verified_start_date": "2022-08-10",
+  "verified_end_date": "2022-08-10",
+  "verified_magnitude_eur_per_l": null,
+  "verified_magnitude_eur_per_l_petrol": null,
+  "verified_magnitude_eur_per_l_diesel": null,
+  "affects_general_retail": "no",
+  "primary_source_url": "https://ens.dk/presse/varmechecken-er-blevet-udbetalt",
+  "secondary_source_url": "https://regeringen.dk/nyheder/2022/over-en-milliard-kroner-til-oeget-varmehjaelp/",
+  "confidence": "high",
+  "in_force_or_announced": "in_force",
+  "policy_explanation": "Denmark did NOT cut motor-fuel excise duties or VAT on petrol/diesel in response to the Russian invasion of Ukraine. The 2022 Danish cost-of-living response was a targeted heating-cost transfer: the 'varmecheck' (heat check), enacted as Lov nr. 445 of 2022 ('Lov om engangstilskud til husstande med lav indkomst og varmekilder omfattet af ekstraordinaere prisstigninger i fyringssaesonen 2021-2022'). A tax-free DKK 6,000 (~EUR 804 at 7.46 DKK/EUR) one-time lump-sum was paid automatically on 10 August 2022 via NemKonto to approximately 411,000 low-income households (annual income <= DKK 650,000 in 2020) heating with natural gas, gas-heavy district heating, heat pumps or direct electric heat as registered in BBR on 1 January 2022. A citizen proposal (borgerforslag FT-10438) to abolish motor-fuel taxes was filed 28 Feb 2022 but never enacted. A separate temporary electricity excise reduction was legislated for Q4 2022 through 2023. Petrol and diesel excise and VAT rates were unchanged throughout 2022-2023.",
+  "notes": "Transfer is a household lump-sum tied to heating source via BBR registration, not at the pump, so affects_general_retail=no and per-litre magnitude is null. DKK->EUR converted at ERM II central rate ~7.46 DKK/EUR. Danish standard VAT remained 25% on motor fuels throughout window. The Q4 2022 electricity excise cut (announced as part of the autumn energy crisis package) does not flow through to road-fuel pump prices.",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "policy_type": "T",
+  "policy_short_label": "Varmecheck (heating-cost transfer)"
+}

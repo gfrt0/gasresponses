@@ -1,0 +1,21 @@
+{
+  "country": "FI",
+  "episode": "2022",
+  "fuel_scope": "petrol_and_diesel",
+  "verified_start_date": "2022-07-01",
+  "verified_end_date": "2022-12-31",
+  "verified_magnitude_eur_per_l_petrol": -0.05,
+  "verified_magnitude_eur_per_l_diesel": -0.12,
+  "primary_source_url": "https://valtioneuvosto.fi/en/-/1410877/government-s-proposal-to-reduce-the-obligation-to-distribute-biofuels-this-year-submitted-to-parliament",
+  "secondary_source_url": "https://tem.fi/en/-/lower-distribution-obligation-for-transport-fuels-to-continue-in-2023",
+  "confidence": "medium",
+  "in_force_or_announced": "in_force",
+  "no_earlier_2022_measure": "yes",
+  "policy_explanation": "Finland did NOT cut fuel excise or VAT in 2022. Two relevant measures: (1) BIOFUEL DISTRIBUTION OBLIGATION (jakeluvelvoite) cut by 7.5 percentage points (from 19.5% to 12.0% for 2022). Government proposal HE 84/2022 submitted to Eduskunta 25 May 2022; law entered into force July 2022 (extended into 2023 by Ministerial Working Group on Preparedness).",
+  "notes": "Finland did NOT cut fuel excise or VAT in 2022. Two relevant measures: (1) BIOFUEL DISTRIBUTION OBLIGATION (jakeluvelvoite) cut by 7.5 percentage points (from 19.5% to 12.0% for 2022). Government proposal HE 84/2022 submitted to Eduskunta 25 May 2022; law entered into force July 2022 (extended into 2023 by Ministerial Working Group on Preparedness). Affects_general_retail = YES (blend-cost reduction passes through to all petrol/diesel litres at pump). Ministry of Economic Affairs and Employment (TEM) ex-ante estimate: ~-12 c/L diesel pump-price impact at prevailing high fuel/HVO prices; impact on petrol 'clearly less' because the obligation is fulfilled more with renewable diesel (HVO) than with bio-petrol -- assigned ~-5 c/L as midpoint petrol estimate (TEM joint statement; ex-post June->July move was -17 c/L diesel and -24 c/L E10 petrol but the government attributed most of the petrol fall to oil-market moves, not the mandate cut). VAT-inclusive (FI VAT 24%) since the mandate cut reduces the pre-tax wholesale cost and VAT applies on the lower base. (2) COMMUTER TAX ALLOWANCE (tyomatkavahennys): max deduction raised from EUR 7,000 to EUR 8,400 and per-km rate raised to EUR 0.30 for own-car commutes for tax year 2022 (HE 47/2022, in force from 2022 tax year, extended to 2023). affects_general_retail = NO -- income-tax deduction, not at-pump. (3) Temporary 5% fuel-cost subsidy for road-transport firms (Feb-Apr 2022, paid retroactively): firm-side, NOT at-pump. NET AT-PUMP: from July 2022, FI petrol ~-0.05 EUR/L and diesel ~-0.12 EUR/L vs counterfactual. FI is clean donor for treatments before July 2022 (e.g., Italy 22 March 2022 window), contaminated thereafter.",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "policy_type": "B",
+  "policy_short_label": "Biofuel distribution obligation cut (19.5→12.0%)",
+  "verified_magnitude_eur_per_l": null
+}

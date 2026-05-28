@@ -1,0 +1,21 @@
+{
+  "country": "SI",
+  "episode": "2022",
+  "fuel_scope": "both",
+  "verified_start_date": "2022-03-15",
+  "verified_end_date": "2023-12-31",
+  "verified_magnitude_eur_per_l": -0.1,
+  "verified_magnitude_eur_per_l_petrol": -0.06,
+  "verified_magnitude_eur_per_l_diesel": -0.13,
+  "primary_source_url": "https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2022-01-0709/uredba-o-dolocitvi-cen-dolocenih-naftnih-derivatov",
+  "secondary_source_url": "https://www.energetika-portal.si/podrocja/energetika/cene-naftnih-derivatov/regulirane-cene-naftnih-derivatov/",
+  "confidence": "high",
+  "in_force_or_announced": "in_force",
+  "policy_explanation": "Following Russia's invasion of Ukraine the Slovenian government issued the Uredba o dolocitvi cen dolocenih naftnih derivatov (Ur. l. RS 36/22), a Decree setting a nationwide binding maximum retail price effective 15 Mar 2022: EUR 1.503/L for NMB-95 petrol and EUR 1.541/L for diesel (VAT 22% incl.). The cap held through 30 Apr 2022 and was paired with temporary excise cuts (excise reduced to ~EUR 0.35901/L on petrol and ~EUR 0.330/L on diesel from 1 Feb to 30 Apr 2022). After a brief deregulation in May, the government re-introduced regulation on 21 Jun 2022 via the Uredba o oblikovanju cen naftnih derivatov (Ur. l. RS 80/22), this time exempting stations on motorways and expressways: prices off-motorway were re-set every 14 days using a Platt's Mediterranean reference formula plus capped wholesale margin, retail margin and excise. The off-motorway regime was extended in mid-2023 and remained in force throughout the window. The first bi-weekly setting (21 Jun-4 Jul 2022) capped NMB-95 at EUR 1.755/L and diesel at EUR 1.848/L. Excise cuts on transport fuels were repeatedly extended through 2022-2023.",
+  "notes": "Magnitudes are the implicit per-litre subsidy versus the unregulated reference price computed by the Ministry methodology: petrol approx EUR 0.06/L and diesel approx EUR 0.13/L at the 15 Mar 2022 introduction (the gap reported by government and trade press vs. early-March market prices). The gap varied bi-weekly with Platt's references and the euro/USD rate; magnitudes here use the announced introductory gap, which is the cleanest verifiable number. Volume-weighted average (~30% petrol, 70% diesel of road fuel sales) gives ~EUR 0.11/L; rounded to 0.10. Motorway-station sales were exempt from 21 Jun 2022 onwards, so the cap binds only on off-motorway volumes (estimated 70-80% of retail). All prices VAT 22% inclusive. Excise cuts (additional ~EUR 0.05-0.08/L vs. pre-crisis statutory rate) are a separate channel and not included in the cap-gap magnitude above.",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "affects_general_retail": true,
+  "policy_type": "M",
+  "policy_short_label": "Maximum-retail-price Uredba (cap)"
+}

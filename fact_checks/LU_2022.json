@@ -1,0 +1,21 @@
+{
+  "country": "LU",
+  "episode": "2022",
+  "fuel_scope": "petrol_and_diesel",
+  "verified_start_date": "2022-04-13",
+  "verified_end_date": "2022-08-31",
+  "verified_magnitude_eur_per_l": -0.075,
+  "verified_magnitude_eur_per_l_petrol": -0.075,
+  "verified_magnitude_eur_per_l_diesel": -0.075,
+  "primary_source_url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2022/04-avril/07-conseil-gouvernement.html",
+  "secondary_source_url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2022/06-juin/16-fayot-backes-solidariteitspak.html",
+  "confidence": "high",
+  "in_force_or_announced": "in_force",
+  "policy_explanation": "As part of the Solidaritéitspak agreed by the tripartite coordination committee on 31 March 2022 in response to the post-invasion fuel-price spike, the Luxembourg government cut the at-pump price of road petrol (essence sans plomb) and road diesel by EUR 0.075/L TTC (VAT-inclusive) from 13 April 2022. The mechanism combined (i) a règlement grand-ducal modifying the autonomous excise duty rates on energy products (amending the RGD of 17 December 2010) and (ii) a loi instaurant une compensation financière permettant la réduction temporaire du prix de vente, so that the 7.5 c/L cut appeared directly in the maxima administrés posted by the Ministère de l'Économie. The cut was originally legislated to run to 31 July 2022 and was extended by one month, to 31 August 2022, by a further RGD adopted by the Conseil de gouvernement on 22 July 2022. The road-fuel rebate was not renewed thereafter; only the heating-oil (mazout) and LPG subsidies were extended (and doubled to 15 c/L for mazout) under Solidaritéitspak 2.0 through end-2023 — those are outside the road-fuel scope of this fact-check.",
+  "notes": "Statutory basis: Solidaritéitspak tripartite agreement of 31 March 2022; règlement grand-ducal modifying the RGD of 17 December 2010 on autonomous excise duty rates on energy products; loi instaurant une compensation financière (Solidaritéitspak law voted by the Chambre des Députés on 16 June 2022). Headline 7.5 c/L is explicitly TTC per government communiqué of 7 April 2022. VAT context: standard Luxembourg VAT was 17% throughout calendar 2022 (applies to fuel); the 1pp temporary cut to 16% applied only from 1 January 2023 to 31 December 2023 (Solidaritéitspak 2.0), with VAT reverting to 17% on 1 January 2024 — i.e. the prompt's wording was reversed. Petrol and diesel received the same 7.5 c/L cut. Luxembourg pump prices are administratively set as binding maxima by the Ministère de l'Économie, so the rebate passes through mechanically (no retailer-margin friction). Heating oil received 7.5 c/L from spring 2022, raised to 15 c/L from 31 October 2022 through 31 December 2023; LPG received 20 c/kg over the same extended window — both excluded from headline magnitude. Extension to 31 August 2022 sourced via gouvernement.lu Conseil de gouvernement résumé of 22 July 2022.",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "affects_general_retail": true,
+  "policy_type": "E",
+  "policy_short_label": "Solidaritéitspak at-pump price cut"
+}

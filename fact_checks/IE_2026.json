@@ -1,0 +1,21 @@
+{
+  "country": "IE",
+  "episode": "2026",
+  "fuel_scope": "petrol_and_diesel",
+  "verified_start_date": "2026-03-24",
+  "verified_end_date": "2026-07-31",
+  "verified_magnitude_eur_per_l_petrol": -0.27,
+  "verified_magnitude_eur_per_l_diesel": -0.32,
+  "primary_source_url": "https://www.gov.ie/en/department-of-the-taoiseach/press-releases/government-announces-new-package-of-fuel-supports/",
+  "secondary_source_url": "https://www.gov.ie/en/department-of-the-taoiseach/press-releases/government-announces-measures-to-reduce-energy-costs/",
+  "confidence": "high",
+  "in_force_or_announced": "in_force",
+  "policy_explanation": "Two-stage cut: stage 1 from 24 March 2026 (-0.15 petrol, -0.20 diesel); stage 2 from 14 April 2026 (+0.10 each). Magnitudes reported are CUMULATIVE VAT-inclusive Mineral Oil Tax reductions since 24 March, full at-pump consumer-facing reductions. Carbon tax 1 May increase formally deferred to October Budget.",
+  "notes": "Two-stage cut: stage 1 from 24 March 2026 (-0.15 petrol, -0.20 diesel); stage 2 from 14 April 2026 (+0.10 each). Magnitudes reported are CUMULATIVE VAT-inclusive Mineral Oil Tax reductions since 24 March, full at-pump consumer-facing reductions. Carbon tax 1 May increase formally deferred to October Budget.",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-04-26",
+  "correction_to_thinkeuropa": "Start date corrected from 14 April 2026 to 24 March 2026 (the 14 April figure is when the SECOND stage was added, not when the cut started). Stage 1 was 15c/20c from 24 March; stage 2 added 10c/10c on 14 April. Implication for donor pool: Ireland is contaminated for the entire 2026 post-window (cut starts before our 23 March observation).",
+  "policy_type": "E",
+  "policy_short_label": "Mineral Oil Tax two-stage cut (24 Mar / 14 Apr 2026)",
+  "verified_magnitude_eur_per_l": null
+}

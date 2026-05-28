@@ -1,0 +1,21 @@
+{
+  "country": "IE",
+  "episode": "2022",
+  "fuel_scope": "petrol_and_diesel",
+  "verified_start_date": "2022-03-10",
+  "verified_end_date": "2023-10-31",
+  "verified_magnitude_eur_per_l_petrol": -0.2,
+  "verified_magnitude_eur_per_l_diesel": -0.15,
+  "primary_source_url": "https://www.gov.ie/en/press-release/113f4-minister-donohoe-announces-temporary-reduction-in-excise-duty-on-fuels/",
+  "secondary_source_url": "https://www.revenue.ie/en/tax-professionals/tdm/excise/excise-duty-rates/energy-excise-duty-rates.pdf",
+  "confidence": "high",
+  "in_force_or_announced": "in_force",
+  "no_earlier_2022_measure": "yes",
+  "policy_explanation": "Minister Donohoe (Finance) announced 9 March 2022, effective from 00:00 on 10 March 2022, a temporary Mineral Oil Tax (MOT) reduction on a VAT-inclusive at-pump basis of 20 c/L petrol, 15 c/L auto diesel, and 2 c/L marked gas oil (MGO/green diesel). Ex-VAT (MOT only) magnitudes are ~16.3 c/L petrol and ~12.2 c/L diesel (VAT rate 23%); MGO carries 13.5% VAT. Originally legislated to expire 31 August 2022 by Financial Resolution of 9 March 2022.",
+  "notes": "Minister Donohoe (Finance) announced 9 March 2022, effective from 00:00 on 10 March 2022, a temporary Mineral Oil Tax (MOT) reduction on a VAT-inclusive at-pump basis of 20 c/L petrol, 15 c/L auto diesel, and 2 c/L marked gas oil (MGO/green diesel). Ex-VAT (MOT only) magnitudes are ~16.3 c/L petrol and ~12.2 c/L diesel (VAT rate 23%); MGO carries 13.5% VAT. Originally legislated to expire 31 August 2022 by Financial Resolution of 9 March 2022. Further Financial Resolution of 27 April 2022 added a 3 c/L cut to MGO from 1 May 2022 (cumulative MGO cut 5 c/L ex-VAT, ~5.4 c/L VAT-incl); petrol and diesel rates were not changed. Budget 2023 (27 September 2022) extended the petrol/diesel/MGO reductions to 28 February 2023; in Feb 2023 the cuts were extended again to 31 May 2023 with phased restoration on 1 June 2023 (petrol -6c, diesel -5c, MGO -1c restored), 1 September 2023 (further partial restoration), and final restoration on 31 October 2023. The MOT is composed of a non-carbon ('excise') and a carbon component; only the non-carbon excise component was cut here, while scheduled carbon-tax (carbon component) increases on 1 May 2022 and 1 May 2023 proceeded as planned. Headline VAT-inclusive magnitudes of -0.20/-0.15 EUR/L are the consumer-facing at-pump cuts in force throughout 10 Mar 2022 - 31 May 2023; the 31 October 2023 end-date reflects the completion of phased restoration.",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "policy_type": "E",
+  "policy_short_label": "Mineral Oil Tax reduction (Donohoe, 9 March 2022)",
+  "verified_magnitude_eur_per_l": null
+}

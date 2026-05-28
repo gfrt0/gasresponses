@@ -1,0 +1,32 @@
+{
+  "country": "SE",
+  "episode": "2026",
+  "fuel_scope": "petrol_and_diesel",
+  "verified_start_date": "2026-05-01",
+  "verified_end_date": "2026-09-30",
+  "verified_magnitude_eur_per_l": -0.095,
+  "verified_magnitude_eur_per_l_petrol": -0.095,
+  "verified_magnitude_eur_per_l_diesel": -0.037,
+  "primary_source_url": "https://www.regeringen.se/rattsliga-dokument/proposition/2026/04/prop.-202526236",
+  "secondary_source_url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/extra-andringsbudget-for-2026-sankt-skatt-pa_hd01fiu48/",
+  "confidence": "high",
+  "in_force_or_announced": "in_force",
+  "policy_explanation": "Sweden's extra ändringsbudget (Prop. 2025/26:236) temporarily reduces the energy tax (energiskatt) on petrol by 0.82 SEK/L and on diesel by 0.319 SEK/L (319 SEK/m3) from 1 May to 30 September 2026, taking environmental class 1 petrol and diesel down to the EU Energy Tax Directive minimum. Decided by Riksdagen 22 April 2026 (bet. 2025/26:FiU48); enacted as Lag 2026:371-374 amending Lagen (1994:1776) om skatt på energi. Including 25% VAT on the foregone excise, the at-pump theoretical relief is approximately 1.025 SEK/L petrol and 0.399 SEK/L diesel, i.e. about 0.095 EUR/L petrol and 0.037 EUR/L diesel at the 2026 average EUR/SEK rate of 10.74 (ECB/Riksbanken). The cut was motivated by elevated international energy prices linked to Middle East conflict and severe winter conditions; statutory ground is the energy tax act, with EU Council derogation under Directive 2003/96/EC.",
+  "notes": "A second, larger measure was ANNOUNCED on 14 May 2026 by Finansdepartementet (promemoria 'Ytterligare tillfälligt sänkt skatt på bensin och diesel', Ds): a temporary 2.40 SEK/L cut in the CO2 tax (koldioxidskatt) on petrol and diesel from 1 July to 30 November 2026, explicitly framed as a response to the ongoing Iran/Hormuz conflict and resulting oil price spike. Including 25% VAT this would imply ~3.00 SEK/L ≈ 0.279 EUR/L additional relief on top of the May-Sep energiskatt cut. As of fact-check date (2026-05-16) the CO2 cut requires both Riksdag enactment and EU Council derogation (granskat förslag, EU Commission notified) and is therefore not yet in force; it is recorded here as announced. If passed, the combined excise relief in Jul-Sep 2026 would reach ~0.375 EUR/L petrol and ~0.317 EUR/L diesel (VAT-incl). Reduktionsplikten (biofuel blending obligation) remains at 10% for both fuels from 1 July 2025 onward (unchanged in 2026); no further cut announced. Exchange rate source: ECB/Riksbanken 2026 average EUR/SEK = 10.74. SEK VAT (moms) = 25%.",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "affects_general_retail": true,
+  "announced_additional_measure": {
+    "mechanism": "koldioxidskatt_cut",
+    "magnitude_sek_per_l_excl_vat": 2.4,
+    "magnitude_eur_per_l_vat_incl": 0.279,
+    "start_date": "2026-07-01",
+    "end_date": "2026-11-30",
+    "status": "announced",
+    "source_url": "https://www.regeringen.se/rattsliga-dokument/departementsserien-och-promemorior/2026/05/ytterligare-tillfalligt-sankt-skatt-pa-bensin-och-diesel/",
+    "secondary_url": "https://www.regeringen.se/pressmeddelanden/2026/05/ytterligare-skattesankningar-pa-drivmedel/",
+    "trigger": "Strait of Hormuz / Iran conflict oil price spike"
+  },
+  "policy_type": "E",
+  "policy_short_label": "Energiskatt temporary cut (Prop. 2025/26:236)"
+}

@@ -1,0 +1,21 @@
+{
+  "country": "FR",
+  "episode": "2026",
+  "fuel_scope": "none",
+  "verified_start_date": null,
+  "verified_end_date": null,
+  "verified_magnitude_eur_per_l": 0.0,
+  "primary_source_url": "https://www.economie.gouv.fr/actualites/carburant-laide-pour-les-travailleurs-grands-rouleurs",
+  "secondary_source_url": "https://www.connexionfrance.com/practical/fuel-price-rises-french-state-records-270m-tax-surplus-in-march/782105",
+  "tertiary_source_url": "https://totalenergies.com/fr/actualites/communiques-presse/totalenergies-maintiendra-sa-politique-plafonnement-carburants-france",
+  "confidence": "high",
+  "in_force_or_announced": "none",
+  "policy_explanation": "No government at-pump fuel tax cut, TICPE excise reduction, VAT change, or generalized 'remise carburant' was in force or announced in France during 2026-01-01 to 2026-05-16. Despite gazole averaging EUR 2.190/L and SP95-E10 EUR 2.041/L (national average, 9 May 2026) following the Strait of Hormuz crisis and Brent spike, the Bayrou government explicitly refused any TICPE/VAT cut, citing fiscal-consolidation constraints (TICPE yields ~EUR 30bn/yr); the state booked a ~EUR 270m fuel-tax windfall in March 2026 alone (EUR 150m TICPE + EUR 120m VAT) vs March 2025.",
+  "notes": "No government at-pump fuel tax cut, TICPE excise reduction, VAT change, or generalized 'remise carburant' was in force or announced in France during 2026-01-01 to 2026-05-16. Despite gazole averaging EUR 2.190/L and SP95-E10 EUR 2.041/L (national average, 9 May 2026) following the Strait of Hormuz crisis and Brent spike, the Bayrou government explicitly refused any TICPE/VAT cut, citing fiscal-consolidation constraints (TICPE yields ~EUR 30bn/yr); the state booked a ~EUR 270m fuel-tax windfall in March 2026 alone (EUR 150m TICPE + EUR 120m VAT) vs March 2025. TICPE rates remain ~EUR 0.59/L diesel and ~EUR 0.60/L petrol unchanged from 2025. Targeted measures (NOT at-pump consumer transfers, excluded from fuel_scope): (i) 'indemnite carburant grands rouleurs' EUR 50 lump-sum income-tested transfer to low-income workers driving >8,000 km/yr or >15 km commute, applications open 2026-05-27 (after window, transfer not at-pump); (ii) GNR aid raised to 15 c/L for agriculture and 30-35 c/L for fishing from May 2026; (iii) BTP/construction sector gets ~20 c/L GNR aid from early May 2026; (iv) biofuel (B100/E85) support being scaled back in 2026 budget. Separately, TotalEnergies announced a PRIVATE voluntary price cap at its 3,300 French stations from 2026-04-08: EUR 1.99/L petrol and EUR 2.25/L diesel (EUR 2.09/L diesel holiday pricing; EUR 1.99/L all fuels for TotalEnergies elec/gas customers including motorway), 'as long as the Middle East crisis lasts'. This is a single-firm commercial policy, not a government measure, not legislated, not universal across the FR retail market, and does not appear in Legifrance/JO. Therefore France records NO government fuel-policy treatment for the 2026 Hormuz episode at the at-pump margin: fuel_scope=none, in_force_or_announced=none.",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "policy_type": "P",
+  "policy_short_label": "TotalEnergies private price cap (no government measure)",
+  "verified_magnitude_eur_per_l_petrol": null,
+  "verified_magnitude_eur_per_l_diesel": null
+}

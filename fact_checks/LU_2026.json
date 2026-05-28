@@ -1,0 +1,21 @@
+{
+  "country": "LU",
+  "episode": "2026_hormuz",
+  "fuel_scope": "none",
+  "verified_start_date": null,
+  "verified_end_date": null,
+  "verified_magnitude_eur_per_l": null,
+  "verified_magnitude_eur_per_l_petrol": null,
+  "verified_magnitude_eur_per_l_diesel": null,
+  "primary_source_url": "https://www.lessentiel.lu/fr/story/carburants-au-luxembourg-face-aux-prix-volatils-le-gouvernement-temporise-103545068",
+  "secondary_source_url": "https://www.lavenir.net/regions/luxembourg/2026/04/14/au-grand-duche-le-diesel-toujours-proche-des-2-euros-le-gouvernement-exclut-de-prendre-des-mesures-ZCENZ3JD4RFDXDUJJUIOCZ4C3A/",
+  "confidence": "high",
+  "in_force_or_announced": "none",
+  "policy_explanation": "Following the late-February 2026 Strait of Hormuz closure and the resulting Brent spike, fuel prices in Luxembourg rose sharply (STATEC: heating oil +78%, diesel +45% Jan-Apr 2026). On 13-14 April 2026, Economy Minister Lex Delles (DP) and Prime Minister Luc Frieden (CSV) publicly excluded any cut to fuel taxation (excise or VAT) in response to the spike. Delles stated 'une eventuelle baisse de la fiscalite sur les carburants serait actuellement contre-productive', citing (i) Luxembourg's already-lower excise/VAT levels vs the Greater Region (BE/FR/DE), (ii) supply-security concerns from a further 'appel d'air' of cross-border tank tourism, and (iii) preference for targeted, EU-coordinated temporary measures over generalised at-pump subsidies. PM Frieden defended waiting until the price shock 'substantially' hits households/firms before acting. Luxembourg's pump-price regulation operates through Ministry-of-Economy daily MAXIMUM-PRICE caps (prix maximaux) under the contrat-programme with GPL, which pass crude/refining cost movements through unchanged; this cap is not a discretionary price-reducing instrument. Standard VAT on motor fuels remained at 17% throughout the window. Excise rates (droits d'accise autonomes + accise commune Benelux) on essence and gasoil routier were unchanged across Jan-Dec 2026. The 2022-2023 7.5 c/L temporary excise rebate had expired in 2023 and was not reactivated. No general-retail at-pump excise or VAT cut, and no consumer fuel rebate, was enacted in Luxembourg during the 2026 episode.",
+  "notes": "Mechanism = explicit non-action; status-quo excise and 17% VAT maintained. Observed mid-window pump-price changes (e.g. -5.7 c/L SP95, -9.7 c/L diesel on 8 May 2026; reductions on 26 Mar 2026) are routine updates of the administratively-set maximum prices reflecting wholesale (Rotterdam-linked) pass-through under the contrat-programme cap, NOT policy interventions. LU pump prices are administratively regulated, which makes LU a problematic SCM donor (administrative cost-plus formula vs competitive retail pass-through). Supporting sources: excise rates table https://douanes.public.lu/fr/accises/taux-droits-accise.html ; GPL fiscal overview https://www.petrol.lu/en/fiscal/ ; STATEC inflation note https://statistiques.public.lu/en/actualites/2026/stn16-previsions-inflation.html ; Chambre des Deputes Budget 2026 fuel-revenue analysis https://www.chd.lu/en/node/3222 . affects_general_retail=false because no price-affecting fiscal measure was adopted.",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "affects_general_retail": false,
+  "policy_type": "N",
+  "policy_short_label": "Declined: no Hormuz response"
+}

@@ -1,0 +1,21 @@
+{
+  "country": "ES",
+  "episode": "2026",
+  "fuel_scope": "petrol_and_diesel",
+  "verified_start_date": "2026-03-22",
+  "verified_end_date": "2026-06-30",
+  "verified_magnitude_eur_per_l": -0.29,
+  "verified_magnitude_eur_per_l_petrol": -0.29,
+  "verified_magnitude_eur_per_l_diesel": -0.23,
+  "primary_source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-6544",
+  "secondary_source_url": "https://www.hacienda.gob.es/es-es/prensa/noticias/paginas/2026/20260320-np-respuesta-guerra-iran.aspx",
+  "confidence": "high",
+  "in_force_or_announced": "in_force",
+  "policy_explanation": "Real Decreto-ley 7/2026, de 20 de marzo, 'Plan Integral de Respuesta a la Crisis en Oriente Medio' (BOE 21 March 2026), in force 22 March - 30 June 2026, combines two general at-pump measures plus sectoral subsidies in response to the Strait of Hormuz / Iran conflict oil-price shock. (i) VAT (IVA) on petrol, diesel, biofuels, fuel oil, LPG, natural gas and kerosene cut from 21% to 10%. (ii) Impuesto Especial sobre Hidrocarburos (IEH) reduced to EU minima: petrol from 47.269 to 35.9 c/L (-11.369 c/L), diesel from 37.9 to 33.0 c/L (-4.9 c/L). Combined VAT-inclusive theoretical pass-through given Hacienda's reference prices (E95 1.80->1.51 EUR/L; diesel 1.90->1.67 EUR/L) is approximately -0.29 EUR/L petrol and -0.23 EUR/L diesel. Headline magnitude uses the petrol figure.",
+  "notes": "Additional sectoral measures (not affecting general retail): direct subsidy of 0.20 EUR/L of professional diesel (gasoleo profesional) for transport firms already on the partial IEH refund, for supplies 22 March - 30 June 2026; equivalent ayudas for hauliers, taxi/VTC, urban bus, farmers, fishers, ganaderos without prior IEH-refund status. IEH professional-diesel refund rate also adjusted. Total package 5.046 bn EUR; IEH fiscal cost 656.5 m EUR. Headline verified_magnitude_eur_per_l reports petrol VAT-inclusive (-0.29); per-fuel fields populated separately. Diesel figure rounded from -0.227 EUR/L computed from Hacienda's example (-12.5 EUR per 55 L tank). VAT 21% baseline confirmed. EC challenge of 28 March 2026 on standstill-clause grounds did not retract the measure.",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "affects_general_retail": true,
+  "policy_type": "E+V",
+  "policy_short_label": "RDL 7/2026: VAT 21→10% + excise to EU minima"
+}

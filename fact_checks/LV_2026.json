@@ -1,0 +1,20 @@
+{
+  "country": "LV",
+  "episode": "2026",
+  "fuel_scope": "diesel_only",
+  "verified_start_date": "2026-04-01",
+  "verified_end_date": "2026-06-30",
+  "verified_magnitude_eur_per_l_petrol": 0.0,
+  "verified_magnitude_eur_per_l_diesel": -0.086,
+  "primary_source_url": "https://likumi.lv/ta/id/348551-grozijumi-likuma-par-akcizes-nodokli-",
+  "secondary_source_url": "https://www.fm.gov.lv/en/jaunums/baltijas-valstis-koordine-ricibu-fm-rosina-lemt-par-akcizes-nodokla-samazinasanu-degvielai",
+  "confidence": "high",
+  "in_force_or_announced": "in_force",
+  "policy_explanation": "Latvia enacted a temporary 3-month excise-duty reduction on diesel fuel from 2026-04-01 to 2026-06-30 in response to the late-February 2026 oil supply disruption (Strait of Hormuz / Middle East crisis). Diesel excise cut from 467 EUR/1000L to 396 EUR/1000L (-71 EUR/1000L, -15.2%). Retail pass-through incl.",
+  "notes": "Latvia enacted a temporary 3-month excise-duty reduction on diesel fuel from 2026-04-01 to 2026-06-30 in response to the late-February 2026 oil supply disruption (Strait of Hormuz / Middle East crisis). Diesel excise cut from 467 EUR/1000L to 396 EUR/1000L (-71 EUR/1000L, -15.2%). Retail pass-through incl. 21% VAT: -0.071 * 1.21 = -0.0859 EUR/L (~8.6 cents/L; matches Finanšu ministrija communication). Marked diesel (agricultural) excise reduced from 70.05 to 21 EUR/1000L over the same window. Bill 'Grozījumi likumā Par akcīzes nodokli' adopted by Saeima in 2nd/final reading on 2026-03-26 with all 94 deputies present voting in favour; Cabinet of Ministers endorsement 2026-03-24. Petrol/gasoline excise NOT cut as a crisis response (a separate +5% annual indexation applies under the 2026 budget law, unrelated to the spike), so petrol magnitude = 0 for this episode. Action coordinated with EE and LT under a Baltic-states framework. Diesel-only treated; petrol = clean within-country control. VAT remains 21% throughout. Background: retail diesel price had risen ~30% to ~2.00 EUR/L since end-February 2026 per FM and LSM (https://eng.lsm.lv/article/economy/economy/26.03.2026-latvia-to-cut-diesel-excise-tax-for-three-months.a640600/). Pre-cut excise floor 467 EUR/1000L per VID rate schedule (https://www.vid.gov.lv/en/excise-duty-rates).",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "policy_type": "E",
+  "policy_short_label": "Diesel-only excise cut (Apr–Jun 2026)",
+  "verified_magnitude_eur_per_l": null
+}

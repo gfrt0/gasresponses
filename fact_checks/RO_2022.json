@@ -1,0 +1,31 @@
+{
+  "country": "RO",
+  "episode": "2022",
+  "fuel_scope": "petrol_and_diesel",
+  "verified_start_date": "2022-07-01",
+  "verified_end_date": "2022-12-31",
+  "verified_magnitude_eur_per_l": -0.101,
+  "verified_magnitude_eur_per_l_petrol": -0.101,
+  "verified_magnitude_eur_per_l_diesel": -0.101,
+  "verified_magnitude_ron_per_l": 0.5,
+  "fx_rate_eur_ron_2022_avg": 4.9308,
+  "fx_rate_source": "ECB / BNR annual average reference rate EUR/RON 2022 = 4.9308; cross-check Investing.com & ExchangeRates.org.uk 2022 historical series.",
+  "primary_source_url": "https://legislatie.just.ro/Public/DetaliiDocument/256926",
+  "secondary_source_url": "https://www.digi24.ro/stiri/economie/energie/guvernul-prelungeste-compensarea-pretului-la-carburanti-cu-50-de-bani-pana-la-sfarsitul-anului-2099809",
+  "confidence": "high",
+  "in_force_or_announced": "in_force",
+  "policy_explanation": "Romania introduced a state-co-funded at-pump price reduction of 0.50 RON/L (VAT-incl) on petrol and diesel via OUG 106/2022 (Monitorul Oficial no. 657, 30 June 2022), in force from 1 July 2022 in response to the price spike following Russia's invasion of Ukraine. Mechanism: retailers who voluntarily applied a 0.50 RON/L (VAT-incl) discount at the pump received 0.25 RON/L compensation from the state budget (via the Ministry of Finance), while bearing the other 0.25 RON/L themselves as a deductible expense. Initial term: 1 July - 30 September 2022; extended through 31 December 2022 by a subsequent amending OUG. The scheme was NOT renewed into 2023: PM Nicolae Ciuca confirmed on 28 Dec 2022 that the measure would end on 1 Jan 2023 (state aid disbursements for already-applied discounts continued administratively until 31 July 2023, but no consumer discount was in force after 31 Dec 2022). Headline magnitude 0.50 RON/L is VAT-inclusive at-pump and converts to ~0.1014 EUR/L at the 2022 BNR/ECB annual average EUR/RON rate of 4.9308.",
+  "notes": "Statutory basis: OUG 106/2022 'pentru sustinerea acordarii de reduceri ale preturilor la benzina si motorina', published Monitorul Oficial no. 657 of 30 June 2022 (legislatie.just.ro/Public/DetaliiDocument/256926). Penalties for non-compliance / resale: 50,000-500,000 RON for legal persons, 5,500-11,000 RON for natural persons. Effective at-pump relief is 0.50 RON/L INCLUSIVE of 19% VAT (state-funded retail subsidy passed through via voluntary retailer participation; major chains -- OMV Petrom, Rompetrol, MOL, Lukoil, Socar -- all enrolled). Per-fuel magnitudes are identical (single flat amount applied to both petrol and diesel). EUR conversion: 0.50 RON / 4.9308 = 0.1014 EUR/L. Window covered by this fact-check is Jan 2022 - Dec 2023: no fuel-tax / VAT / subsidy measure was in force Jan-Jun 2022; routine Jan 1 inflation indexation of excises actually raised rates slightly. Measure ran 1 Jul - 31 Dec 2022. No equivalent measure in 2023.",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "affects_general_retail": true,
+  "tertiary_sources": [
+    "https://www.ceccarbusinessmagazine.ro/guvernul-a-aprobat-oug-privind-compensarea-cu-50-de-bani-a-preturilor-la-carburanti-a9800/",
+    "https://www.avocatnet.ro/articol_61827/De-azi-comercian%C8%9Bii-care-reduc-pre%C8%9Bul-carburantului-cu-50-de-bani-pe-litru-sunt-compensa%C8%9Bi-de-stat.html",
+    "https://www.romania-insider.com/romania-ends-fuel-subisidy-scheme",
+    "https://economie.hotnews.ro/stiri-energie-25817951-guvernul-prelungeste-compensarea-50-bani-carburanti-ciuca-reusit-stabilizam-chiar-scada-preturile.htm",
+    "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-ron.en.html"
+  ],
+  "policy_type": "E",
+  "policy_short_label": "OUG 106/2022 state-co-funded at-pump reduction"
+}

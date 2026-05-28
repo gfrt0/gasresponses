@@ -1,0 +1,21 @@
+{
+  "country": "IT",
+  "episode": "2026",
+  "fuel_scope": "petrol_and_diesel",
+  "verified_start_date": "2026-03-19",
+  "verified_end_date": "2026-05-22",
+  "verified_magnitude_eur_per_l": -0.244,
+  "verified_magnitude_eur_per_l_petrol": -0.213,
+  "verified_magnitude_eur_per_l_diesel": -0.244,
+  "primary_source_url": "https://temi.camera.it/leg19/provvedimento/disposizioni-urgenti-in-materia-di-prezzi-petroliferi-connessi-alle-crisi-dei-mercati-internazionali.html",
+  "secondary_source_url": "https://www.ansa.it/sito/notizie/economia/2026/05/09/mef-ok-al-decreto-per-il-taglio-delle-accise-sui-carburanti-fino-al-225_b07e15ac-e8e7-4c8e-bc66-41c1343425b2.html",
+  "confidence": "high",
+  "in_force_or_announced": "in_force",
+  "policy_explanation": "Italy cut fuel excise (accisa) in response to the Strait of Hormuz crisis and resulting oil-price spike (Brent rising from ~EUR 60 to >EUR 100/bbl in days). The petrol/diesel excise was reduced by 20 c/L (from EUR 672.90 to EUR 472.90 per 1000 L) and the LPG excise by 10 c/kg (from EUR 267.77 to EUR 167.77 per 1000 kg); with Italian VAT at 22%, this passes through to roughly 24.4 c/L VAT-incl on petrol & diesel and ~12 c/L VAT-incl on LPG. Rolled out via four successive instruments: (i) DL 33/2026 of 18 Mar 2026, in force 19 Mar - 7 Apr; (ii) DL 42/2026 of 3 Apr 2026, in force 8 Apr - 1 May; (iii) DL 63/2026 of 30 Apr 2026, in force 2 May - 10 May; (iv) MEF interministerial decree of 8 May 2026 (G.U. 9 May), in force 11 May - 22 May, which reduced the petrol cut to 5 c/L excise (~6.1 c/L VAT-incl) while keeping the diesel cut at 20 c/L excise (~24.4 c/L VAT-incl). DL 33/2026 also added trasporto/pesca tax credits and gave the Garante dei prezzi (MIMIT) anti-speculation monitoring powers.",
+  "notes": "Headline verified_magnitude (-0.244 EUR/L VAT-incl) is the dominant single magnitude in force throughout the longest phase (19 Mar - 10 May, 53 of 65 days) and matches the diesel figure for the entire 19 Mar - 22 May window. Petrol day-weighted average over 19 Mar - 22 May (65 days) = (54 d * 0.244 + 11 d * 0.061) / 65 = 0.213 EUR/L VAT-incl; the petrol cut was scaled back from 20 to 5 c/L excise from 11 May. LPG cut (~12 c/L VAT-incl, both phases) not included in headline because scope field is petrol_and_diesel. Fiscal cost: DL 33 EUR 527.4 m (of which EUR 417.4 m excise relief), total package across all four phases ~EUR 700-900 m, financed by VAT surplus on higher pump prices. A pre-legislated structural harmonisation step (art. 30, Legge di Bilancio 2026) took effect 1 Jan 2026, BEFORE the Hormuz episode and unrelated to it: petrol excise -4.05 c/L (-4.94 c/L VAT-incl) and diesel excise +4.05 c/L (+4.94 c/L VAT-incl), both converging to EUR 672.90/1000 L. This is the SAD-reduction harmonisation, not a crisis response, and is approximately revenue-neutral. The headline magnitudes above are CUMULATIVE relative to the pre-19-Mar baseline (i.e. they include both the harmonisation step and DL 33-onwards Hormuz cut). Source: https://www.senato.it/service/PDF/PDFServer/BGT/1477486.pdf. Subsequent harmonisation steps in 2027 remain on the books; no further steps were executed within Jan-Dec 2026 beyond the 1 Jan step. No fuel-price cap, no bonus carburante voucher, and no VAT-rate cut were adopted in 2026; the Hormuz response was confined to the excise reduction plus the credito d'imposta for trucking/fishing.",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "affects_general_retail": true,
+  "policy_type": "E",
+  "policy_short_label": "DL 33/2026 art. 2 excise cut (Hormuz response)"
+}

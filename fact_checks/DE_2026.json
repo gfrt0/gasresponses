@@ -1,0 +1,21 @@
+{
+  "country": "DE",
+  "episode": "2026",
+  "fuel_scope": "petrol_and_diesel",
+  "verified_start_date": "2026-05-01",
+  "verified_end_date": "2026-06-30",
+  "verified_magnitude_eur_per_l": -0.17,
+  "verified_magnitude_eur_per_l_petrol": -0.17,
+  "verified_magnitude_eur_per_l_diesel": -0.17,
+  "primary_source_url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw17-de-energiesteuersenkung-1165890",
+  "secondary_source_url": "https://www.bundesfinanzministerium.de/Content/DE/FAQ/energiesteuersenkung.html",
+  "confidence": "high",
+  "in_force_or_announced": "in_force",
+  "policy_explanation": "Germany's 2026 'Tankrabatt' is a temporary cut of the Energiesteuer (energy excise) on petrol, diesel and equivalent fuels (incl. HVO) by 14.04 cents per litre. Grossed up for the 19% VAT applied to the lower base, the at-pump reduction is approximately 17 cents per litre, applied identically to petrol (Benzin) and diesel. The Bundestag passed the measure on 24 April 2026 (451 in favour, 134 against, 1 abstention); it is in force from 1 May 2026 to 30 June 2026. Trigger: ~30% crude price rise following the Iran/Strait of Hormuz crisis from 28 February 2026.",
+  "notes": "Fiscal cost ~EUR 1.6 bn for 2026. A second 'Kraftstoffmaßnahmenpaket' tightens cartel law and restricts service-station price changes to once per day, but is non-price (no direct at-pump magnitude) and not coded here. A proposed Entfernungspauschale (commuter allowance) rise to 50 c/km was REJECTED by the Bundestag (448 against, 136 in favour) — no commuter-allowance change enacted; commuter allowance would not be at-pump in any case (affects_general_retail='no' for that channel). A voluntary employer-paid tax-free relief premium of up to EUR 1,000 was passed by the Bundestag but rejected by the Bundesrat on 8 May 2026; not at-pump. Magnitude verified against ifo Tankrabatt-Tracker and Bundeskartellamt MTS-K oversight (https://www.bundeskartellamt.de/DE/Aufgaben/MarkttransparenzstelleFuerKraftstoffe/Tankrabatt/Tankrabatt_node.html).",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "affects_general_retail": "yes",
+  "policy_type": "E",
+  "policy_short_label": "Tankrabatt 2026 (Energiesteuer cut)"
+}

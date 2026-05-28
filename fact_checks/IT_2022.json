@@ -1,0 +1,21 @@
+{
+  "country": "IT",
+  "episode": "2022",
+  "fuel_scope": "petrol_and_diesel",
+  "verified_start_date": "2022-03-22",
+  "verified_end_date": "2022-12-31",
+  "verified_magnitude_eur_per_l": -0.305,
+  "verified_magnitude_eur_per_l_petrol": -0.305,
+  "verified_magnitude_eur_per_l_diesel": -0.305,
+  "primary_source_url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2022-03-21&atto.codiceRedazionale=22G00032&elenco30giorni=false",
+  "secondary_source_url": "https://documenti.camera.it/leg18/dossier/testi/D22021a.htm",
+  "confidence": "high",
+  "in_force_or_announced": "in_force",
+  "policy_explanation": "In response to fuel-price spikes after Russia's 24 Feb 2022 invasion of Ukraine, the Draghi government enacted DL 21/2022 ('Decreto Energia/Ucraina', GU n.67 of 21 Mar 2022, in force from 22 Mar 2022), temporarily cutting the excise duty (accisa) on petrol and automotive diesel by 25.00 c/L (net of VAT). Including the foregone 22% VAT on the excise reduction, the theoretical at-pump relief equals 30.5 c/L for both fuels. Petrol excise was cut from 728.40 to 478.40 EUR/1000L; diesel excise from 617.40 to 367.40 EUR/1000L. The cut was rolled over by a sequence of decrees through 30 Nov 2022 at the same magnitude, then reduced to 15.00 c/L excise (= 18.3 c/L VAT-incl) for 1-31 Dec 2022 under the Meloni government, and allowed to lapse on 31 Dec 2022.",
+  "notes": "Phase schedule (all VAT-incl at-pump magnitudes, petrol and diesel identical): (i) 22 Mar - 21 Apr 2022 (DL 21/2022, art.1-2): -30.5 c/L; (ii) 22 Apr - 2 May 2022 (DM MEF-MITE 18 Mar 2022 / DM 6 Apr 2022 extending to early May): -30.5 c/L; (iii) 3 May - 8 Jul 2022 (DL 38/2022 and DM 24 Jun 2022): -30.5 c/L; (iv) 9 Jul - 2 Aug, then through 21 Aug 2022 (DL 80/2022, DL 100/2022 'Decreto Aiuti bis'): -30.5 c/L; (v) 22 Aug - 20 Sep 2022 (DM MEF 19 Aug 2022): -30.5 c/L; (vi) 21 Sep - 17 Oct 2022 (DM 13 Sep 2022, then DL 144/2022 'Aiuti ter'): -30.5 c/L; (vii) 18 Oct - 18 Nov 2022 (DM 30 Sep 2022 and DM 19 Oct 2022): -30.5 c/L; (viii) 19 Nov - 30 Nov 2022 (DL 176/2022 'Aiuti quater', art.2): -30.5 c/L; (ix) 1 Dec - 31 Dec 2022 (DL 179/2022 of 23 Nov 2022): reduced to -18.3 c/L (excise cut down to 15 c/L; petrol accisa 578.40, diesel 467.40 EUR/1000L). Measure expired 31 Dec 2022; Legge di Bilancio 2023 did not renew it. Headline verified_magnitude reports the dominant Mar-Nov 2022 phase (-0.305 EUR/L); Dec 2022 phase documented above. Fiscal cost ~ EUR 7 bn through end-2022 (Pagella Politica / MEF).",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "affects_general_retail": true,
+  "policy_type": "E",
+  "policy_short_label": "DL 21/2022 'Decreto Energia/Ucraina' excise cut"
+}

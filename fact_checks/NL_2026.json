@@ -1,0 +1,21 @@
+{
+  "country": "NL",
+  "episode": "2026_hormuz",
+  "fuel_scope": "none",
+  "verified_start_date": null,
+  "verified_end_date": null,
+  "verified_magnitude_eur_per_l": null,
+  "verified_magnitude_eur_per_l_petrol": null,
+  "verified_magnitude_eur_per_l_diesel": null,
+  "primary_source_url": "https://www.tweedekamer.nl/kamerstukken/plenaire_verslagen/kamer_in_het_kort/maatregelen-kabinet-hoge-energie-en",
+  "secondary_source_url": "https://zoek.officielebekendmakingen.nl/stb-2025-444.html",
+  "confidence": "high",
+  "in_force_or_announced": "none",
+  "policy_explanation": "Following the late-February 2026 Strait of Hormuz closure and the resulting Brent spike, the Dutch cabinet-Jetten declined to adopt any new at-pump excise or VAT cut on motor fuels. At the Tweede Kamer plenary debate of 22 April 2026 with PM Jetten and Minister of Finance Heinen on 'hoge energie- en brandstofprijzen', motions from PVV, JA21 and Groep Markuszower calling for a further accijnsverlaging on benzine/diesel were rejected; Heinen stated that broad excise cuts are 'zeer duur', poorly targeted, and fiscally unsustainable (estimated ~EUR 1 bn/yr). Instead, the cabinet announced (20 April 2026) a roughly EUR 1 bn koopkracht/relief package consisting of non-price-of-fuel measures: accelerated home insulation subsidies, EV purchase subsidies, an increased tax-free commuting allowance (reiskostenvergoeding), reduced motor vehicle tax (mrb) for company cars, a summer 49-euro OV-ticket and an Emergency Energy Fund. Standard 21% Dutch VAT on motor fuels was not changed. Statutory excise rates for 2026 (petrol 84.47 c/L, diesel 55.23 c/L, LPG 19.93 c/L) were set by Belastingplan 2026 (Stb. 2025, 444, published 23 December 2025) BEFORE the Hormuz crisis: the law extended the 2022 accijnskorting through 31 December 2026 but with a partial claw-back via a ChristenUnie amendment (excise on petrol +5.5 c/L, diesel +3.6 c/L, LPG +1.3 c/L from 1 January 2026 versus 2025, ~EUR 448 m reallocated to public transport). Because this extension predates the February 2026 spike, is a partial phase-out (not a deepening) of the pre-existing 2022 cut, and was not enacted in response to the Hormuz episode, it is not coded as a 2026 episodic measure here. No new retail fuel-price measure was adopted in the Netherlands during the January-December 2026 window.",
+  "notes": "Tweede Kamer (50PLUS, GL-PvdA, SP) voted in April 2026 to commission a STUDY of statutory maximum retail fuel prices ('maximumprijzen brandstof'); this is an investigation, not an enacted price-cut and has no magnitude. Pre-crisis context: relative to a fully un-discounted 2026 benchmark, the carried-over accijnskorting retains roughly 17.3 c/L on petrol and 11.1 c/L on diesel (excise-side); at 21% VAT this would be ~20.9 c/L and ~13.4 c/L at the pump, but this discount was instituted under the 2022 Russia/Ukraine energy crisis and only carried forward by Belastingplan 2026, so affects_general_retail=false for the 2026 Hormuz episode coding. Confirmed in Dutch press: EW Magazine (March/April 2026), Reformatorisch Dagblad (April 2026), NL Times (14 April 2026 - 'Won't cut petrol or diesel tax'), taxlive.nl, mobilityenergy.com (11 March 2026 - 'kabinet verkent maatregelen ... wacht ontwikkelingen af'), ondernemersplein.overheid.nl. ANWB lobbied unsuccessfully against the partial phase-out.",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "affects_general_retail": false,
+  "policy_type": "N",
+  "policy_short_label": "Declined: no new excise/VAT cut"
+}

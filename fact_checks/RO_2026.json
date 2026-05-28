@@ -1,0 +1,21 @@
+{
+  "country": "RO",
+  "episode": "2026",
+  "fuel_scope": "diesel_only",
+  "verified_start_date": "2026-04-07",
+  "verified_end_date": "2026-12-31",
+  "verified_magnitude_eur_per_l": -0.0707,
+  "verified_magnitude_eur_per_l_petrol": 0.0,
+  "verified_magnitude_eur_per_l_diesel": -0.0707,
+  "primary_source_url": "https://startupcafe.ro/oug-24-2026-in-monitorul-oficial-scaderea-accizei-la-motorina-din-data-de-7-aprilie-si-contributia-de-solidaritate-de-la-companiile-petroliere-97515",
+  "secondary_source_url": "https://www.romania-insider.com/romania-cut-excise-duty-fuel-april-2026",
+  "confidence": "high",
+  "in_force_or_announced": "in_force",
+  "policy_explanation": "In response to the 2026 Strait-of-Hormuz oil-price shock, the Romanian Government adopted Emergency Ordinance OUG 24/2026 (published in Monitorul Oficial Part I, No. 272 on 3-4 April 2026, in force from 7 April 2026), which temporarily reduced the excise duty on standard diesel sold on the domestic market by RON 300 per 1,000 litres (i.e. RON 0.30/L), from RON 2,804.29 to RON 2,504.29 per 1,000 L. Including the 21% standard VAT (in force since 1 August 2025), the at-pump theoretical relief is RON 0.36/L on diesel. Converted at the BNR/ECB 2026 average reference rate of 1 EUR = 5.0945 RON, this is approximately EUR 0.0707/L diesel. The measure was adopted alongside OUG 19/2026 declaring a fuel-market crisis, and is paired with a progressive solidarity contribution (1.5%-9.9% on oil-company revenues when Brent exceeds USD 70/bbl). No equivalent excise or VAT cut was adopted for petrol/gasoline (benzina) over the 2026 episode; the government explicitly ruled out a VAT cut to avoid EU infringement risk.",
+  "notes": "Petrol scope = 0 (no general at-pump measure on benzina). Diesel measure ties duration to the declared crisis under OUG 19/2026 (no fixed sunset); end-date 2026-12-31 used as the window-cap for the Jan-Dec 2026 episode. Pre-cut diesel excise RON 2,804.29/1,000 L is above the EU minimum of EUR 330/1,000 L (~RON 1,679 at 2026 average); the cut to RON 2,504.29/1,000 L (~EUR 491/1,000 L) remains EU-compliant. A separate pre-existing sector-restricted scheme for hauliers compensates RON 0.65/L (1 Jan-31 Mar 2026) and RON 0.85/L (1 Apr-31 Dec 2026); this does not affect general retail. VAT was raised to 21% (from 19%) on 1 August 2025; standard rate verified at 21% for 2026. Exchange rate source: ECB/BNR reference; 2026 annual average 1 EUR = 5.0945 RON (end-April spot reached 5.1417 RON/EUR amid political turmoil over the no-confidence motion). Headline verified_magnitude uses the diesel VAT-inclusive figure since petrol scope is 0. Supersedes earlier 2026-04-26 fact-check (which used an end date of 30 June 2026 tied to the initial crisis declaration and EUR 0.059/L without including the 21% VAT uplift on the foregone excise).",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "affects_general_retail": true,
+  "policy_type": "E",
+  "policy_short_label": "OUG 24/2026 diesel-only at-pump reduction"
+}

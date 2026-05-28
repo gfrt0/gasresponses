@@ -1,0 +1,21 @@
+{
+  "country": "BE",
+  "episode": "2026_hormuz",
+  "fuel_scope": "none",
+  "verified_start_date": null,
+  "verified_end_date": null,
+  "verified_magnitude_eur_per_l": null,
+  "verified_magnitude_eur_per_l_petrol": null,
+  "verified_magnitude_eur_per_l_diesel": null,
+  "primary_source_url": "https://www.dhnet.be/conso/prixenergie/2026/04/03/prix-de-lenergie-pas-de-cliquet-inverse-mais-le-gouvernement-federal-prend-dautres-mesures-44YGUU2AW5D3BDMQQY5HG2EN24/",
+  "secondary_source_url": "https://fr.flows.be/transport/2026/04/pas-de-cliquet-inverse-sur-le-carburant-la-tlv-est-respectee/",
+  "confidence": "high",
+  "in_force_or_announced": "none",
+  "policy_explanation": "Following the late-February 2026 Strait of Hormuz closure and the resulting Brent spike from roughly EUR 60 to over EUR 100/bbl, the De Wever (Arizona) federal government on 3 April 2026 publicly rejected activating the 'cliquet inversé' (reverse-ratchet excise-cut mechanism on petrol and diesel) that had been proposed by MR (Bouchez/Clarinval) and Les Engagés. PM Bart De Wever cited National Bank of Belgium advice that public finances had no margin to absorb a generalised at-pump subsidy. Instead, at the 17 April 2026 ministerial council, the government earmarked the surplus excise/VAT revenue from higher pump prices (estimated around EUR 60 million) for two targeted, non-price-reducing transfers: (i) commuting-cost support for workers and (ii) heating-cost support for vulnerable households using fossil fuels. The pre-existing professional-diesel partial-rebate scheme for hauliers (carburant professionnel) was maintained at its standing parameters but was not enhanced in response to the spike. Statutory maximum retail prices (the daily 'contrat-programme' cap) continued to pass through crude movements unchanged. Standard VAT on motor fuels remained at 21%. No general-retail at-pump excise or VAT cut was enacted in Belgium during the Jan-Dec 2026 window. The structural positive cliquet (which only raises excises when pre-tax prices fall) had no trigger during the spike.",
+  "notes": "Energy Minister Mathieu Bihet stated authorities were 'monitoring continuously' but took no retail price-cut action. Separately, the 2026-2029 budget agreement schedules an INCREASE in petrol/diesel excise from 1 Jan 2027 (outside this episode window). Professional-diesel rebate is a structural, pre-crisis instrument and is not a 2026 crisis response. Corroborating Belgian press: lalibre.be (19 Mar 2026 - government considers reverse ratchet), dhnet.be (3 Apr 2026 - rejection), fr.flows.be (Apr 2026 - TLV confirms decision), belganewsagency.eu (industry pressure). Magnitude is null because no retail price-affecting measure was adopted; affects_general_retail=false.",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "affects_general_retail": false,
+  "policy_type": "N",
+  "policy_short_label": "Declined: no Hormuz response"
+}

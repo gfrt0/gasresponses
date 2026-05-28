@@ -1,0 +1,21 @@
+{
+  "country": "CY",
+  "episode": "2022",
+  "fuel_scope": "petrol, diesel, heating oil",
+  "verified_start_date": "2022-03-03",
+  "verified_end_date": "2023-07-01",
+  "verified_magnitude_eur_per_l": -0.083,
+  "verified_magnitude_eur_per_l_petrol": -0.083,
+  "verified_magnitude_eur_per_l_diesel": -0.083,
+  "primary_source_url": "https://cyprus-mail.com/2023/07/01/fuel-subsidy-ends-prices-return-to-previous-levels/",
+  "secondary_source_url": "https://www.cyprusprofile.com/articles/fuel-tax-be-reduced-7-cents-liter",
+  "confidence": "high",
+  "in_force_or_announced": "in_force",
+  "policy_explanation": "On 3 March 2022 the Cypriot Council of Ministers (announced by Finance Minister Constantinos Petrides) cut excise duty on petrol and diesel by 7 cents/L (equivalent to 8.3 cents/L VAT-inclusive at the pump given Cyprus's 19% VAT) and on heating oil by 6.4 cents/L VAT-inclusive. The measure was extended successively (to 30 Sept 2022, then to 15 Jan 2023, and again through H1-2023) before being allowed to expire on 1 July 2023, at which point pump prices for both petrol and diesel jumped by 8.3 cents/L, confirming the at-pump magnitude.",
+  "notes": "Headline excise cut was 7 cents/L (petrol/diesel) and ~5.5 cents/L (heating oil) ex-VAT; gross VAT-inclusive pump impact 8.3 cents/L for petrol and diesel, 6.4 cents/L for heating oil. Dominant period: 3 Mar 2022 – 1 Jul 2023 (approx. 16 months). Sept 2022 Cyprus Mail extension reporting briefly described diesel as 8.3c excise — this conflates the VAT-inclusive figure; the consistent reading across sources (announcement and termination) is 7c excise / 8.3c at pump for both petrol and diesel. Fiscal cost estimated at €40m initial, rising to €33m+ cumulative across extensions.",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "affects_general_retail": true,
+  "policy_type": "E",
+  "policy_short_label": "Excise cut (3 March 2022 Council of Ministers)"
+}

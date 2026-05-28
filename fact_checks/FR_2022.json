@@ -1,0 +1,21 @@
+{
+  "country": "FR",
+  "episode": "2022",
+  "fuel_scope": "petrol_and_diesel",
+  "verified_start_date": "2022-04-01",
+  "verified_end_date": "2022-12-31",
+  "verified_magnitude_eur_per_l_petrol": -0.2,
+  "verified_magnitude_eur_per_l_diesel": -0.2,
+  "primary_source_url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000045410518",
+  "secondary_source_url": "https://www.info.gouv.fr/actualite/30-centimes-en-moins-par-litre-de-carburant-des-le-1er-septembre",
+  "confidence": "high",
+  "in_force_or_announced": "in_force",
+  "no_earlier_2022_measure": "yes",
+  "policy_explanation": "France's 'remise carburant' (aide exceptionnelle a l'acquisition de carburants) was a flat per-litre subsidy applied at the pump to petrol, diesel and LPG, financed by the State and paid to distributors who passed it through net of taxes (the rebate was applied on the ex-VAT base, so consumers also saved the 20% VAT on the rebated amount). Three phases: (i) Decret n.2022-423 of 25 March 2022 set the aid at 15 EUR/hL ex-VAT = 0.15 EUR/L ex-VAT = 0.18 EUR/L VAT-incl, in force 1 April - 31 August 2022 (Article 4); (ii) Decret n.2022-1168 of 22 August 2022 raised it to 25 c/L ex-VAT = 0.30 EUR/L VAT-incl from 1 September to 15 November 2022; (iii) the same decree set 8.33 c/L ex-VAT = 0.10 EUR/L VAT-incl from 16 November to 31 December 2022.",
+  "notes": "France's 'remise carburant' (aide exceptionnelle a l'acquisition de carburants) was a flat per-litre subsidy applied at the pump to petrol, diesel and LPG, financed by the State and paid to distributors who passed it through net of taxes (the rebate was applied on the ex-VAT base, so consumers also saved the 20% VAT on the rebated amount). Three phases: (i) Decret n.2022-423 of 25 March 2022 set the aid at 15 EUR/hL ex-VAT = 0.15 EUR/L ex-VAT = 0.18 EUR/L VAT-incl, in force 1 April - 31 August 2022 (Article 4); (ii) Decret n.2022-1168 of 22 August 2022 raised it to 25 c/L ex-VAT = 0.30 EUR/L VAT-incl from 1 September to 15 November 2022; (iii) the same decree set 8.33 c/L ex-VAT = 0.10 EUR/L VAT-incl from 16 November to 31 December 2022. Headline figure (-0.20 EUR/L VAT-incl, both fuels) is the day-weighted average over the full 1 Apr - 31 Dec 2022 window: (153d * 0.18 + 76d * 0.30 + 46d * 0.10) / 275d = 0.1998. Dominant single magnitude (longest phase, also initial post-invasion response) was -0.18 EUR/L VAT-incl from 1 April - 31 August 2022. No fuel-tax or rebate measure was in force during 1 Jan - 31 March 2022, so FR is a clean pre-invasion donor for Italy's 22 March 2022 treatment window. Separately, a flat-rate 'indemnite carburant' of EUR 100 per eligible low-income worker was paid in Q1 2023 (decret n.2023-2 of 2 January 2023), but that is a lump-sum transfer (not a per-litre price intervention) and falls outside the 2022 episode definition.",
+  "fact_check_method": "llm_agent_websearch",
+  "fact_check_date": "2026-05-16",
+  "policy_type": "E",
+  "policy_short_label": "Remise carburant (at-pump per-litre subsidy)",
+  "verified_magnitude_eur_per_l": null
+}
